@@ -2,6 +2,13 @@
 
 Regeln: `Apps/CLAUDE.md`, Abschnitt „Endlektorat der Texte“. Je Seite ein Abschnitt, neuester oben.
 
+## DeepWave – Unterseiten `forschung/` und `en/research/`, 28.11.2026
+
+Neue Forschungsseite in beiden Sprachen, elf belegte Quellen, Nachweise maschinell gegen PubMed
+und Crossref geprüft. Anrede im Deutschen an zehn Stellen von „Sie“ auf „du“ korrigiert.
+Dabei behoben: die DeepWave-Unterdomain fehlte vollständig in der `sitemap.xml`.
+Vollständiges Protokoll: `seiten/deepwave/_LEKTORAT.md`.
+
 ## Lesepfadfinder – Unterseiten `presse/` und `selbst-entscheiden/` (+ Fußzeile/Schule auf `index.html`), 03.10.2026
 
 **Umfang:** alle sichtbaren Texte beider neuen Seiten (Titel, Meta-Description, OG-Texte und -Alt, Brotkrumen,
