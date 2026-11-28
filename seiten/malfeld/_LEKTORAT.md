@@ -1,3 +1,31 @@
+# Endlektorat – Malfeld-Seite
+
+## 28.11.2026, abends – was die Einreichungen an der Seite ändern
+
+Anlass: iOS 1.1 (21.1) und Android 0.9.1 (22) sind eingereicht, und bei Apple gibt es seit
+heute die 7-Tage-Testphase. Geprüft wurde Punkt 4 des Endlektorats – **jede Behauptung
+gegen den Laden, in dem sie gilt**, und diesmal gegen *beide* Läden.
+
+| Stelle | Vorher | Jetzt | Warum |
+|---|---|---|---|
+| Fragen, „Gibt es Malfeld fürs iPhone?“ | „das neue ‚Üben‘ … kommt zuerst auf Android und danach dort“ | „… für iPhone und iPad ist es eingereicht und kommt, sobald Apple die Version freigegeben hat – zusammen mit dem Monatsabo“ | Der Vorbehalt stimmte, war aber unbestimmt. „Eingereicht“ ist prüfbar; ein Datum verspreche ich nicht, denn Apples Prüfdauer kennt niemand |
+| Preise, Kleingedrucktes | „Ein Abo lässt sich jederzeit in Google Play kündigen“ | Gratistage **in beiden Läden**, Einführungspreis **nur bei Google Play**, Kündigen in Play *und* in den iPhone-Einstellungen | Seit heute haben beide Abos auch bei Apple sieben Gratistage. Den Jahres-Einführungspreis von 19,99 € gibt es dort nicht: Apple lässt je Abo **ein** Einstiegsangebot zu, und das ist die Testphase |
+| Fragen, „Braucht die App Internet?“ | „nur für Käufe über Google Play“ | „… über Google Play oder den App Store“ | Die Seite wirbt seit Oktober für beide Plattformen |
+| Fragen, „neues Gerät“ | „Käufe hängen am Google-Konto“ | „am Google- bzw. Apple-Konto“ | Dasselbe |
+| Preise, Fußnote | „Stand Oktober 2026“ | „Stand November 2026“ | – |
+
+**Bewusst nicht geändert:** Die Preistabelle nennt weiter alle drei Wege ohne Plattform-Vermerk.
+Das Monatsabo ist bei Apple noch in Prüfung; stehen bleibt es trotzdem, weil die Fußnote jetzt
+sagt, wo was gilt, und die Frage daneben das Monatsabo ausdrücklich nennt.
+
+**Offen und kein Textproblem:** Die Seite verspricht das Üben an sechs Stellen und **zeigt es in
+keinem einzigen Bild** – die Galerie stammt aus dem Store-Satz 0.8.1 (Start, Reise, Frei erkunden,
+Zahlenraum, Zahlenstrahl, Brüche). Dieselbe Lücke, die bei Apple heute geschlossen wurde und bei
+Play als Punkt **O8** offen ist. Ein Bild dazu braucht einen Emulator-Lauf mit 1080×1920 wie der
+übrige Satz, nicht den Prüf-Screenshot vom 27.11. (1080×2400, Aufgabe 1·7, fremde Gerätehöhe).
+
+---
+
 # Endlektorat – Malfeld-Seite (`seiten/malfeld/`), 03.10.2026
 
 Nur Deutsch: Der Store-Eintrag hat kein en-US → keine `/en/`.
