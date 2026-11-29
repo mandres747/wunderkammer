@@ -8,6 +8,7 @@ Neue Forschungsseite in beiden Sprachen, elf belegte Quellen, Nachweise maschine
 und Crossref geprüft. Anrede im Deutschen an zehn Stellen von „Sie“ auf „du“ korrigiert.
 Dabei behoben: die DeepWave-Unterdomain fehlte vollständig in der `sitemap.xml`.
 Vollständiges Protokoll: `seiten/deepwave/_LEKTORAT.md`.
+**Hochgeladen am 29.11.2026**, live gegengeprüft: beide Seiten HTTP 200, elf Quellenanker, `stil.css` mit der Quellenregel, vier DeepWave-Adressen in der `sitemap.xml` der Hauptdomain.
 
 ## Lesepfadfinder – Unterseiten `presse/` und `selbst-entscheiden/` (+ Fußzeile/Schule auf `index.html`), 03.10.2026
 
