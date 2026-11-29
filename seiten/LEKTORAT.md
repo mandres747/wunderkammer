@@ -2,6 +2,17 @@
 
 Regeln: `Apps/CLAUDE.md`, Abschnitt „Endlektorat der Texte“. Je Seite ein Abschnitt, neuester oben.
 
+## Wortgenau – Unterseiten `forschung/` und `en/research/`, 29.11.2026
+
+Neue Forschungsseite in beiden Sprachen, 19 belegte Quellen, Nachweise maschinell gegen Crossref und
+PubMed geprüft. Dabei **vier falsche DOI-Angaben im Rechercheheft des App-Repos** gefunden und
+richtiggestellt (Castelhano & Muter 2001, Öquist & Goldstein 2003, Aquilante u. a. 2001, Fine u. a.
+1997). Wichtiger noch: Die **350-WPM-Grenze**, die beide Hauptseiten bisher als „Studien zeigen"
+führten, stammt aus **einer** Arbeit, die nur im Abstract vorliegt – und eine zweite Studie fand beim
+wörtlichen Verständnis schon bei 250 WPM einen Unterschied. Zahlenleiste und FAQ sind deshalb auf
+beiden Hauptseiten entschärft und verlinken jetzt die Quellenlage. Acht Playwright-Zustände sauber.
+Vollständiges Protokoll: `seiten/wortgenau/_LEKTORAT.md`.
+
 ## Mühlenarchiv – der Start wird nachgeholt, 29.11.2026
 
 `noindex` entfernt, JSON-LD und beide Play-Knöpfe eingeschaltet, alle „Erscheint bald"-Sätze

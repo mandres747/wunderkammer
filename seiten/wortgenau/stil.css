@@ -148,6 +148,15 @@ h1 .orp { color: var(--orp); }
 .liste { margin: 0; padding-left: 1.1em; }
 .liste li { margin-bottom: .4em; }
 .liste li::marker { color: var(--marke); }
+
+/* Quellenliste der Forschungsseite: Nummer mit Abstand, lange DOI-Links duerfen brechen,
+   die angesprungene Quelle wird hervorgehoben (Sprungziel sichtbar machen). */
+.liste--quellen { padding-left: 1.6em; }
+.liste--quellen li { margin-bottom: .7em; }
+.liste--quellen li::marker { content: counter(list-item) ".  "; color: var(--marke); }
+.liste--quellen a { overflow-wrap: anywhere; }
+.liste--quellen .kleingedruckt { display: inline; margin-top: 0; }
+.liste--quellen li:target { background: var(--flaeche-2); border-radius: 6px; box-shadow: 0 0 0 6px var(--flaeche-2); }
 .forschung { margin-top: 26px; display: grid; gap: 0; border: 1px solid var(--haar); border-radius: 10px; overflow: hidden; }
 @media (min-width: 720px) { .forschung { grid-template-columns: repeat(3, 1fr); } }
 .forschung div { padding: 18px 20px; background: var(--flaeche); border-bottom: 1px solid var(--haar); }
