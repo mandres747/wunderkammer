@@ -10,6 +10,8 @@ Dabei behoben: die DeepWave-Unterdomain fehlte vollständig in der `sitemap.xml`
 Vollständiges Protokoll: `seiten/deepwave/_LEKTORAT.md`.
 **Hochgeladen am 29.11.2026**, live gegengeprüft: beide Seiten HTTP 200, elf Quellenanker, `stil.css` mit der Quellenregel, vier DeepWave-Adressen in der `sitemap.xml` der Hauptdomain.
 
+**Search Console, 29.11.2026.** Sitemap neu eingereicht: Google liest jetzt **24** statt 20 Seiten. Indexierung beantragt für `/forschung/`, `/en/research/` und die DeepWave-Startseite. Dabei gesehen, was größer ist als die Sitemap-Lücke: von 46 bekannten Seiten der ganzen Domain sind **5 indexiert**, 25 stehen auf »Gecrawlt – zurzeit nicht indexiert« – darunter die DeepWave-Startseite (gecrawlt 07.10.) und `wunderkammer-apps.de/deepwave/` (gecrawlt 24.10.). Beide dürfen indexiert werden und sind technisch in Ordnung; Google hält sie schlicht nicht für indexwürdig. Das ist kein Fehler, den ein Tag behebt, sondern eine Frage des Inhalts – und genau deshalb zählt die Forschungsseite. Offen: die beiden DeepWave-Seiten sind **nahezu dieselbe Seite ohne `canonical` zueinander**. Außerdem gefunden: **Mühlenarchiv trägt `noindex`, obwohl die App seit Oktober im Play Store steht** (APMS-Befund #724); `einsatz` und `kerbe` tragen ihn zu Recht.
+
 ## Lesepfadfinder – Unterseiten `presse/` und `selbst-entscheiden/` (+ Fußzeile/Schule auf `index.html`), 03.10.2026
 
 **Umfang:** alle sichtbaren Texte beider neuen Seiten (Titel, Meta-Description, OG-Texte und -Alt, Brotkrumen,
