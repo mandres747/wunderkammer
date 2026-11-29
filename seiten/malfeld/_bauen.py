@@ -1,6 +1,7 @@
 """Baut Schriften und Bilder der Malfeld-Seite aus dem App-Repo (nur lesend).
 
-Produktions-Track: 0.8.1 (15), seit 08.10.2026 live im Store (play_scan.py bestätigt).
+Produktions-Track: 0.9.0 (21), live seit 28.11.2026; 0.9.1 (22) liegt bei Google
+in Prüfung. Die Telefonbilder stammen aus dem Satz 0.8.1, das Übungsbild aus 0.9.1.
 Aufruf: python seiten/malfeld/_bauen.py
 """
 import sys
@@ -16,6 +17,7 @@ APP = Path(r"D:/Apps/malfeld")
 FONTS = APP / "app/src/main/res/font"
 LIZ = APP / "app/src/main/assets/licenses"
 SHOTS = APP / "store/assets/screenshots-0.8.1"
+SHOTS_091 = APP / "store/assets/screenshots-0.9.1"
 B = HIER / "bilder"
 S = HIER / "schrift"
 
@@ -30,6 +32,12 @@ for lic in ["PlaypenSans-OFL.txt", "AtkinsonHyperlegible-OFL.txt"]:
 for f in sorted((SHOTS / "telefon").glob("*.png")):
     for w in (360, 720):
         print(f.name, w, webp(f, B / f"telefon-{f.stem}-{w}.webp", w))
+# Neu seit 0.9.1: das Üben. Der Satz 0.8.1 zeigt es in keinem Bild, obwohl die Seite
+# es an sechs Stellen verspricht (APMS-Punkt O8, Lektorat 28.11.2026).
+for f in sorted((SHOTS_091 / "telefon").glob("*.png")):
+    for w in (360, 720):
+        print(f.name, w, webp(f, B / f"telefon-{f.stem}-{w}.webp", w))
+
 # 10-Zoll-Tablet quer: Reise und Brüche
 for stem in ["02_reise", "06_pizza"]:
     for w in (800, 1600):

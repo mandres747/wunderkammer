@@ -18,11 +18,17 @@ gegen den Laden, in dem sie gilt**, und diesmal gegen *beide* Läden.
 Das Monatsabo ist bei Apple noch in Prüfung; stehen bleibt es trotzdem, weil die Fußnote jetzt
 sagt, wo was gilt, und die Frage daneben das Monatsabo ausdrücklich nennt.
 
-**Offen und kein Textproblem:** Die Seite verspricht das Üben an sechs Stellen und **zeigt es in
-keinem einzigen Bild** – die Galerie stammt aus dem Store-Satz 0.8.1 (Start, Reise, Frei erkunden,
-Zahlenraum, Zahlenstrahl, Brüche). Dieselbe Lücke, die bei Apple heute geschlossen wurde und bei
-Play als Punkt **O8** offen ist. Ein Bild dazu braucht einen Emulator-Lauf mit 1080×1920 wie der
-übrige Satz, nicht den Prüf-Screenshot vom 27.11. (1080×2400, Aufgabe 1·7, fremde Gerätehöhe).
+**War offen, am 29.11.2026 geschlossen:** Die Seite versprach das Üben an sechs Stellen und
+zeigte es in **keinem einzigen Bild** – die Galerie stammte aus dem Store-Satz 0.8.1 (Start,
+Reise, Frei erkunden, Zahlenraum, Zahlenstrahl, Brüche). Jetzt steht das Üben an **zweiter**
+Stelle der Handy-Galerie: 4 · 7, getippt 24, darunter das in zwei Blöcke getrennte Punktefeld
+und der Satz, woher die 28 kommt – also genau das, was die Seite mit „mit dem Feld als
+Korrektur“ verspricht. Aufgenommen am Emulator in 1080×1920 wie der übrige Satz, nicht aus dem
+Prüf-Screenshot vom 27.11. (1080×2400, Aufgabe 1·7, fremde Gerätehöhe). Dasselbe Bild steht seit
+heute im Play-Eintrag; damit ist auch APMS-Punkt **O8** (Befund #674) zu.
+
+**Weiter offen:** Die Tablet-Galerie zeigt zwei Bilder (Reise, Brüche) und das Üben nicht. Das
+ist kleiner als die Handy-Lücke – die Seite wirbt nicht mit Tablet-Bildern –, aber es bleibt.
 
 ---
 
