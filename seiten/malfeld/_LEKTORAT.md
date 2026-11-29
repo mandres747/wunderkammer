@@ -27,8 +27,13 @@ Korrektur“ verspricht. Aufgenommen am Emulator in 1080×1920 wie der übrige S
 Prüf-Screenshot vom 27.11. (1080×2400, Aufgabe 1·7, fremde Gerätehöhe). Dasselbe Bild steht seit
 heute im Play-Eintrag; damit ist auch APMS-Punkt **O8** (Befund #674) zu.
 
-**Weiter offen:** Die Tablet-Galerie zeigt zwei Bilder (Reise, Brüche) und das Üben nicht. Das
-ist kleiner als die Handy-Lücke – die Seite wirbt nicht mit Tablet-Bildern –, aber es bleibt.
+**Weiter offen – und seit dem Abend des 29.11.2026 mit Grund:** Die Tablet-Galerie zeigt zwei
+Bilder (Reise, Brüche) und das Üben nicht. Beide sind 10-Zoll-Aufnahmen quer, und genau dort
+sieht der Übungsbildschirm schlecht aus: ab 700 dp legt die App den Kopf links und die Bühne
+rechts, beim Üben bleibt die linke Hälfte leer (Befund **#725**, dazu der zurückgestellte
+**#717** vom iPad). Ein Bild davon würde der Seite schaden, nicht helfen. Im Play-Eintrag hat
+der **7-Zoll-Satz** das Üben seit demselben Tag – hochkant, einspaltig, dort stimmt das Bild.
+Die Galerie zieht nach, sobald #725 behoben ist.
 
 ---
 
