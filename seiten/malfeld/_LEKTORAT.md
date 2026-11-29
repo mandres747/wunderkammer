@@ -1,5 +1,29 @@
 # Endlektorat – Malfeld-Seite
 
+## 29.11.2026 – das Üben steht jetzt auch in der Tabletgalerie
+
+Anlass: Android **0.9.2 (23)** ist bei Google eingereicht und löst die 22 ab. Damit ist
+Befund #725 draußen – die Lernkarte mit schlankem Kopf liegt im Querformat mittig statt
+zweispaltig mit leerer linker Hälfte. Bis dahin zeigte die Seite auf dem Tablet nur Reise
+und Brüche: **nicht aus Versehen.** Ein Bild des Übens hätte die halbleere Fläche
+beworben, und zwar wahrheitsgemäß – nur eben als Werbung für einen Fehler.
+
+Neuer Text (Punkt 1–3 und 5 des Endlektorats, Punkt 4 am Bild gegengelesen):
+
+| Stelle | Text | Geprüft gegen |
+|---|---|---|
+| Bildunterschrift, drittes Tabletbild | „Auf dem Tablet: Üben mit Korrektur am Punktefeld“ | Form wie die Nachbarn („Auf dem Tablet: …“), Begriffe „Üben“ und „Punktefeld“ wie in App und Store |
+| Alternativtext | Frage, Ergebniszeile, Rückmeldesatz und das Punktefeld aus zwei Blöcken | Wort für Wort am Bild `store/assets/screenshots-0.9.2/tablet10/02_ueben.png`; Malpunkt · mit geschützten Leerzeichen wie überall sonst |
+
+**Bewusst so:** Der Alternativtext nennt die Zahlen der Aufgabe (4 · 7 = 28, getippt 24),
+nicht den Fortschrittssatz „4 von 10 kannst du schon“. Er beschreibt, was zu sehen ist,
+und soll keine zweite Werbezeile sein.
+
+**Layout:** Drei Bilder in einem Zweispalter lassen eines allein. Das letzte nimmt deshalb
+beide Spalten und sitzt mittig in derselben Breite (`stil.css`, Regel mit Begründung) –
+eine leere Spalte neben ausgerechnet diesem Bild wäre eine unfreiwillige Pointe.
+
+
 ## 28.11.2026, abends – was die Einreichungen an der Seite ändern
 
 Anlass: iOS 1.1 (21.1) und Android 0.9.1 (22) sind eingereicht, und bei Apple gibt es seit

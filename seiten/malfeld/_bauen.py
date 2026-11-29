@@ -1,7 +1,8 @@
 """Baut Schriften und Bilder der Malfeld-Seite aus dem App-Repo (nur lesend).
 
-Produktions-Track: 0.9.0 (21), live seit 28.11.2026; 0.9.1 (22) liegt bei Google
-in Prüfung. Die Telefonbilder stammen aus dem Satz 0.8.1, das Übungsbild aus 0.9.1.
+Produktions-Track: 0.9.2 (23), seit 29.11.2026 bei Google eingereicht (die 22 hat
+sie nie erreicht - 23 enthält sie). Die Telefonbilder stammen aus dem Satz 0.8.1,
+das Übungsbild vom Telefon aus 0.9.1, das vom Tablet aus 0.9.2.
 Aufruf: python seiten/malfeld/_bauen.py
 """
 import sys
@@ -18,6 +19,7 @@ FONTS = APP / "app/src/main/res/font"
 LIZ = APP / "app/src/main/assets/licenses"
 SHOTS = APP / "store/assets/screenshots-0.8.1"
 SHOTS_091 = APP / "store/assets/screenshots-0.9.1"
+SHOTS_092 = APP / "store/assets/screenshots-0.9.2"
 B = HIER / "bilder"
 S = HIER / "schrift"
 
@@ -42,6 +44,13 @@ for f in sorted((SHOTS_091 / "telefon").glob("*.png")):
 for stem in ["02_reise", "06_pizza"]:
     for w in (800, 1600):
         print(stem, w, webp(SHOTS / "tablet10" / f"{stem}.png", B / f"tablet-{stem}-{w}.webp", w))
+# Neu seit 0.9.2: das Üben auch auf dem Tablet. Der Satz 0.8.1 hat dafür kein Bild,
+# und bis 0.9.1 wäre eines falsch gewesen: Im Querformat blieb die linke Hälfte leer
+# (Befund #725). Erst 0.9.2 legt die Karte mittig - deshalb kommt dieses eine Bild
+# aus einem anderen Satz als seine beiden Nachbarn.
+for w in (800, 1600):
+    print("02_ueben", w, webp(SHOTS_092 / "tablet10" / "02_ueben.png",
+                              B / f"tablet-02_ueben-{w}.webp", w))
 
 # Icons
 icon = APP / "store/assets/icon_512.png"
