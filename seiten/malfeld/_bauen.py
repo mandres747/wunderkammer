@@ -1,7 +1,7 @@
 """Baut Schriften und Bilder der Malfeld-Seite aus dem App-Repo (nur lesend).
 
-Produktions-Track: 0.9.2 (23), seit 29.11.2026 bei Google eingereicht (die 22 hat
-sie nie erreicht - 23 enthält sie). Die Telefonbilder stammen aus dem Satz 0.8.1,
+Produktions-Track: 0.9.2 (23), seit 29.11.2026 bei Google in Prüfung; live ist noch
+0.9.1 (22). Das Tabletbild zeigt 0.9.2 - es geht erst mit deren Freigabe auf. Die Telefonbilder stammen aus dem Satz 0.8.1,
 das Übungsbild vom Telefon aus 0.9.1, das vom Tablet aus 0.9.2.
 Aufruf: python seiten/malfeld/_bauen.py
 """

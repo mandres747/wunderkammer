@@ -2,7 +2,8 @@
 
 ## 29.11.2026 – das Üben steht jetzt auch in der Tabletgalerie
 
-Anlass: Android **0.9.2 (23)** ist bei Google eingereicht und löst die 22 ab. Damit ist
+Anlass: Android **0.9.2 (23)** ist bei Google in Prüfung und löst die heute live
+gegangene 22 ab, sobald sie durch ist. Damit ist
 Befund #725 draußen – die Lernkarte mit schlankem Kopf liegt im Querformat mittig statt
 zweispaltig mit leerer linker Hälfte. Bis dahin zeigte die Seite auf dem Tablet nur Reise
 und Brüche: **nicht aus Versehen.** Ein Bild des Übens hätte die halbleere Fläche
