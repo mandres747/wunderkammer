@@ -1,3 +1,54 @@
+# Nachtrag 1 – der Start wird nachgeholt, 29.11.2026
+
+**Anlass:** APMS-Befund #724. Die Seite stand seit dem 03.10.2026 auf dem Vorab-Stand, obwohl
+Mühlenarchiv 0.4.0 **seit dem 22.10.2026 in der Produktion** ist. Gefunden nicht auf der Seite,
+sondern in der Google Search Console: beide Fassungen standen unter »Durch noindex-Tag
+ausgeschlossen«, zuletzt gecrawlt am 07./08.10.2026. Sieben Wochen lang konnte die Werbeseite
+einer verkauften App in keinem Suchergebnis erscheinen.
+
+**Belege, auf denen jede geänderte Zahl steht** (nichts aus dem alten Entwurf übernommen):
+
+| Was | Woher |
+|---|---|
+| App ist öffentlich | Play-Store-Seite `de.muehlenarchiv.app` HTTP 200, `og:title` »Mühlenarchiv: Mühle-Brettspiel – Apps bei Google Play«; APMS: »Play live 0.4.0« |
+| Archiv-Kauf 2,99 € / $2.79 | Play-API `monetization.onetimeproducts`, `archiv_freischalten`, Zustand ACTIVE, DE und US AVAILABLE |
+| Drei Theme-Packs je 0,99 € / $0.89 | dieselbe Abfrage: `theme_messing_bakelit`, `theme_ebenholz_perlmutt`, `theme_kreide_schiefer`, alle ACTIVE |
+| Gratis-Umfang und die sechs Spielweisen im Kauf | `Spiele/muehlen/docs/STORE.md` (Stand 22.10., Rest-Welle) |
+| Sieben Spielarten | `core/engine/.../Varianten.kt`, `ALLE` = NEUNER, SECHSER, ZWOELFER, MORABARABA, LASKER, DREIER, ACHI |
+
+**Was sich geändert hat, in beiden Sprachen:**
+
+- **`noindex` entfernt**, JSON-LD und beide Google-Play-Knöpfe eingeschaltet – die drei Dinge,
+  die der Kommentar über dem Tag selbst als Startbedingung nannte.
+- **„Erscheint bald" ist überall weg:** Beschreibung, Held, Schlussabschnitt und die Frage
+  „Wann erscheint Mühlenarchiv?" (sie ist beantwortet und steht nicht mehr da).
+- **Der Preisabschnitt stimmte in drei Punkten nicht mehr.** Er versprach „ein einziger,
+  einmaliger Kauf" – es sind vier Produkte. Er verschwieg die **sechs Spielweisen**, die der
+  Kauf öffnet (Vorgabe, Nebelmühle, Angekündigter Zug, Simultanmühle, Regelwerkstatt, Zwei
+  Bretter ein Kopf). Und er nannte den Gratis-Umfang zu klein: **Wetten, Zeitbank und
+  Kippbrett** sind seit der Rest-Welle gratis.
+- **Die Theme-Packs standen nirgends auf der Seite.** Jetzt als eigener Absatz unter den beiden
+  Karten – mit dem Satz, der am meisten zählt: sie ändern nur die Optik, nicht das Spiel. Dazu
+  eine neue Frage im FAQ („Muss ich die Theme-Packs kaufen?"), die dasselbe noch einmal sagt.
+  Bewusst **keine dritte Preiskarte**: das Raster ist zweispaltig, eine dritte Karte stünde als
+  Waise in der zweiten Reihe – und die Packs sind Beiwerk, keine dritte Kaufentscheidung.
+- **Kleingedrucktes:** „Geplanter Preis … Stand Oktober 2026. Die App ist noch nicht
+  erschienen" → „Preis … Stand November 2026". Der Satz, dass der Preis bei Google Play
+  verbindlich ist, bleibt.
+
+**Bewusst belassen:** der JSON-LD-Preis `0` – die App selbst ist gratis, gekauft wird erst in
+ihr. Die CSS-Regel `.bald` bleibt im Stilblatt, obwohl sie jetzt ungenutzt ist; sie ist das
+Muster für die nächste Vorab-Seite.
+
+**Danach geprüft:** HTML-Baum beider Seiten fehlerfrei geschachtelt, JSON-LD maschinell
+geparst, kein Kommentarrest (`-->`) übrig, beide Seiten am lokalen Server in Chrome angesehen
+(Held, Preisabschnitt, FAQ, Schluss). Und **die Sitemap**: von elf Werbeseiten standen nur drei
+Unterdomänen darin, die Datenschutzseiten dagegen alle – die Sitemap führte also die Pflichttexte
+und verschwieg die Verkaufsseiten. Elf Adressen nachgetragen (`kopfkarte`, `malfeld`, `mancala`,
+`muehlenarchiv`, `wortgenau`, `zunft`, je DE und EN, soweit vorhanden und live). `einsatz` und
+`kerbe` bleiben draußen: ihr `noindex` ist richtig, beide Apps sind nicht in Produktion.
+
+
 # Endlektorat – Mühlenarchiv, `seiten/muehlenarchiv/` (DE + EN), 03.10.2026
 
 **Status der App:** nicht in Produktion (API 03.10.: `production` leer, `alpha` 0.3.0 (4), `internal` 0.2.0 (3);

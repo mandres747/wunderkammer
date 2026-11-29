@@ -2,6 +2,15 @@
 
 Regeln: `Apps/CLAUDE.md`, Abschnitt „Endlektorat der Texte“. Je Seite ein Abschnitt, neuester oben.
 
+## Mühlenarchiv – der Start wird nachgeholt, 29.11.2026
+
+`noindex` entfernt, JSON-LD und beide Play-Knöpfe eingeschaltet, alle „Erscheint bald"-Sätze
+ersetzt. Der Preisabschnitt stimmte in drei Punkten nicht mehr: vier Produkte statt einem,
+sechs fehlende Spielweisen im Kauf, zu kleiner Gratis-Umfang. Preise gegen die Play-API geprüft
+(2,99 €/$2.79 und drei Theme-Packs zu 0,99 €/$0.89), nicht gegen den alten Entwurf. Dabei elf
+fehlende Werbeseiten in die `sitemap.xml` nachgetragen. Protokoll:
+`seiten/muehlenarchiv/_LEKTORAT.md`.
+
 ## DeepWave – Unterseiten `forschung/` und `en/research/`, 28.11.2026
 
 Neue Forschungsseite in beiden Sprachen, elf belegte Quellen, Nachweise maschinell gegen PubMed
