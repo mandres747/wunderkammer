@@ -33,7 +33,11 @@ sieht der Übungsbildschirm schlecht aus: ab 700 dp legt die App den Kopf links 
 rechts, beim Üben bleibt die linke Hälfte leer (Befund **#725**, dazu der zurückgestellte
 **#717** vom iPad). Ein Bild davon würde der Seite schaden, nicht helfen. Im Play-Eintrag hat
 der **7-Zoll-Satz** das Üben seit demselben Tag – hochkant, einspaltig, dort stimmt das Bild.
-Die Galerie zieht nach, sobald #725 behoben ist.
+**Nachtrag vom selben Abend:** #725 ist in **0.9.2** behoben – der Übungsbildschirm liegt im
+Querformat jetzt als mittige Karte statt in zwei Spalten, und das 10-Zoll-Bild ist aufgenommen
+(`malfeld/store/assets/screenshots-0.9.2/tablet10/`). In die Galerie kommt es trotzdem erst,
+wenn 0.9.2 veröffentlicht ist: Die Seite wirbt für die App, die man heute laden kann, und das
+ist 0.9.0. Dann in einem Zug mit dem Play-Satz.
 
 ---
 
