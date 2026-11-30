@@ -2,6 +2,42 @@
 
 Regeln: `Apps/CLAUDE.md`, Abschnitt „Endlektorat der Texte“. Je Seite ein Abschnitt, neuester oben.
 
+## Wortgenau – die Seite nennt jetzt beide Plattformen, 30.11.2026
+
+**Anlass:** Testleser-Befund W5 / APMS #790. Der Apple-Eintrag führt
+`https://wortgenau.wunderkammer-apps.de/` **sowohl als Produkt- als auch als
+Support-URL** – ein Prüfer, der sie anklickt, sah eine Seite, die ausdrücklich
+sagte: „Nein, Wortgenau gibt es nur für Android." Nutzerentscheidung vom
+30.11.2026: vollständig auf beide Plattformen.
+
+**Umfang:** `seiten/wortgenau/index.html` und `seiten/wortgenau/en/index.html`,
+je sechs Stellen.
+
+| Stelle | alt | neu |
+|---|---|---|
+| `<title>` | „RSVP-Reader für Android" | „… für Android und iOS" |
+| ld+json | `"operatingSystem":"Android"` | `["Android","iOS"]` |
+| Hinweis unter dem Abzeichen | „Für Android ab Version 8." | … plus „Die Fassung für iPhone und iPad ist in Vorbereitung" mit Sprungmarke |
+| FAQ „Gibt es Wortgenau fürs iPhone?" | „Nein, nur für Android." | „Noch nicht zum Herunterladen" – mit dem Stand und den zwei Unterschieden (Sprachausgabe des Systems, kein verknüpfter EPUB-Ordner) |
+| FAQ Kaufwiederherstellung | „hängt an deinem Google-Konto" | „am Konto beim jeweiligen Laden – Google auf Android, Apple auf iOS" |
+| Preis-Kleingedrucktes | „den Google Play beim Kauf anzeigt" | „den der jeweilige Laden beim Kauf anzeigt" |
+
+**Bewusst NICHT geändert – und das ist der Kern des Durchgangs:** Es gibt
+**kein App-Store-Abzeichen und keinen App-Store-Link.** Apple hat zu diesem
+Zeitpunkt noch keinen Build; Version 1.0 steht auf `PREPARE_FOR_SUBMISSION`
+(`appstore.py status wortgenau`, `_ios/apps.json`: „kein Build hochgeladen").
+Ein Abzeichen würde also eine Verfügbarkeit behaupten, die es nicht gibt, und
+auf einen Link führen, der nicht funktioniert. Prüfpunkt 4 des Endlektorats
+(„inhaltlich wahr") geht hier vor dem kürzesten Weg. Die zwei Abzeichenstellen
+(Kopf und Schlussabschnitt) tragen deshalb weiter nur Google Play; nachzutragen
+ist beides, sobald Apple freigibt.
+
+**Geprüft:** beide Seiten gegen die Ankerliste (keine toten Sprungmarken), das
+`ld+json` auf gültiges JSON, genau eine `h1` je Seite, und nach dem Hochladen
+der Live-Stand per `curl` in beiden Sprachen. Die Formulierung „ist in
+Vorbereitung" ist absichtlich ohne Datum – ein Termin, den Apple setzt, ist
+keiner, den wir versprechen können.
+
 ## Wortgenau – Unterseiten `forschung/` und `en/research/`, 29.11.2026
 
 Neue Forschungsseite in beiden Sprachen, 19 belegte Quellen, Nachweise maschinell gegen Crossref und
