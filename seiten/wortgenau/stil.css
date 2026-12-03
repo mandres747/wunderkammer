@@ -199,5 +199,10 @@ h1 .orp { color: var(--orp); }
 .fuss p { margin: 0 0 6px; }
 
 [hidden] { display: none !important; }
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.schluss .badges { justify-content: center; }
 .badge { display: inline-block; width: 220px; }
 .badge img { width: 100%; }
+/* Der Google-Badge bringt seinen Rand im Bild mit, der Apple-SVG nicht. */
+.badge--apple { width: auto; display: inline-flex; align-items: center; padding: 15px 0; }
+.badge--apple img { height: 56px; width: auto; }
