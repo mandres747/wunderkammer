@@ -1,5 +1,5 @@
 {
-  "stand": "2026-11-17",
+  "stand": "2026-12-03",
   "zweck": "Anlass-Register der Marketing-Beobachtung. Grundlage ist MARKETING.md §3 (Bespielen nach echten Anlaessen, keine kuenstliche Kadenz) und MONETARISIERUNG.md §11.4. Gelesen von _tools/werbecheck.py (Teil F und --hook): offene Anlaesse erscheinen beim Sitzungsstart, bis sie erledigt oder begruendet abgewaehlt sind. Das Register ERINNERT - es postet nichts. Posten und Pinnen bleibt beim Nutzer (§4.9).",
   "hinweis": "Felder je Anlass: id (kurz, eindeutig) | app | kanal (bluesky | pinterest | beides) | art (start = App-Start/Store-Freigabe, version = neue Version mit sichtbarer Aenderung, saison = Saisonfenster mit 4-6 Wochen Vorlauf, frist = etwas verfaellt) | was (eine Zeile, was zu tun ist) | faellig (ab diesem Tag gilt der Anlass als offen, ISO) | frist (Tag, an dem es zu spaet ist, oder null) | beleg (Fundstelle - ohne Fundstelle kein Anlass, APP_REGELN/BEFUNDE) | entwurf (Datei mit dem fertigen Entwurf, oder null) | erledigt (null, oder 'JJJJ-MM-TT: was passiert ist', oder 'entfaellt: Grund'). Neue Anlaesse traegt die Sitzung ein, die das Ereignis bemerkt - ein Anlass ohne Eintrag ist ein Anlass, der vergessen wird.",
   "anlaesse": [
@@ -61,6 +61,18 @@
       "frist": "2027-02-01",
       "beleg": "almanach/docs/MARKETING.md §10 ('naechstes Fenster: Rauhnaechte 21.12.-1.1., danach Aussaat Februar-April'); MONETARISIERUNG.md §4.6 (Vorlauf 4-6 Wochen)",
       "entwurf": null,
+      "erledigt": null
+    },
+    {
+      "id": "wortgenau-start-bluesky",
+      "app": "Wortgenau",
+      "kanal": "bluesky",
+      "art": "start",
+      "was": "Startpost: Wortgenau steht seit dem 02.12.2026 in BEIDEN Laeden (Play 1.1.0 (23), App Store 1.1.0 (25), 174 Laender) - und seit dem 03.12. mit 27 uebersetzten Store-Texten. Bisher keine Zeile dazu.",
+      "faellig": "2026-12-02",
+      "frist": null,
+      "beleg": "PROJEKTE.md Zeile Wortgenau (beide Laeden live, per API gegengeprueft); apms.py play meldet 'live 1.1.0 (23)'; Bluesky-Feed am 03.12.2026 gelesen: letzter Post 08.10.2026",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
       "erledigt": null
     }
   ]
