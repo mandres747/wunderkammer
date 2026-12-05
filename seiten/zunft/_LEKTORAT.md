@@ -54,3 +54,35 @@ kommt nicht vor (Regel aus `wuerfelwerkstatt/CLAUDE.md`).
 **Vor dem Produktionsstart zu ändern:** `noindex` raus, Badge-Kommentare einschalten, `installUrl` ins JSON-LD,
 „Erscheint bald“-Kästen und Testsätze ersetzen, Preise und Gratis-Grenzen neu gegen Code (`ALLES_FREI = false`) und
 API prüfen.
+
+## 05.12.2026: der App Store ist nachgezogen (DE + EN)
+
+**Anlass:** Durchsicht der Wunderkammer nach der iOS-Einreichung von Wortgenau. Dabei
+gemessen, welche Seite ein App-Store-Abzeichen trägt und welche App laut `_ios/apps.json`
+live ist. Von elf Seiten fehlte es bei zweien – hier und bei Kopfkarte.
+
+**Gegenprobe vor der Änderung, öffentlich und ohne Anmeldung** (iTunes-Lookup,
+`https://itunes.apple.com/lookup?id=6820245472&country=de`): Zunft der Sechs steht seit dem **05.11.2026** im App Store, aktuell Fassung **1.2** (30.11.2026), ab iOS 16, gratis, Deutsch und Englisch.
+
+**Geändert (DE + EN):**
+
+- Das vorbereitete `<!-- APPSTORE-LIVE -->` samt »iPhone & iPad: bald im App
+  Store« ist durch das echte Abzeichen ersetzt – an beiden Stellen (Held und Abschluss).
+  Beide Abzeichen stehen jetzt in einem `.badges`-Rahmen wie auf den übrigen Seiten.
+- **Die FAQ war schlicht falsch:** »Nein, Zunft der Sechs gibt es nur für Android.« –
+  und das seit dem 05.11., also einen Monat lang. Jetzt mit Datum, Fassung und Verweis.
+- Titel und JSON-LD (`operatingSystem`) nennen beide Plattformen.
+- Der Hinweis unter den Abzeichen und die Sprach-FAQ nannten nur TalkBack; auf iOS heißt
+  der Bildschirmleser VoiceOver.
+- Die Gerätewechsel-FAQ band den Zunftbrief ans Google-Konto und den Spielstand an die
+  Android-Sicherung – jetzt beide Läden, iCloud mitgenannt.
+- Das Preis-Kleingedruckte sagte »der Preis, den **Google Play** beim Kauf anzeigt« –
+  jetzt »der jeweilige Laden«.
+
+**Prüfpunkt 4 (inhaltlich wahr):** Maßstab war der ausgelieferte Apple-Store-Text
+(`Spiele/wuerfelwerkstatt/store/appstore/de-DE/description.txt`). Der Vergleich mit dem Play-Text ergab genau **einen** Unterschied: TalkBack gegen VoiceOver. Der Funktionsumfang ist also wirklich derselbe –
+deshalb steht dieser Satz jetzt in der FAQ, statt dass sie schweigt.
+
+**Gesehen, nicht nur gebaut:** beide Seiten lokal ausgeliefert und im Browser gemessen –
+Play-Abzeichen 240 px breit, 93 px hoch, Apple-Abzeichen daneben, beide Bilder geladen, kein
+Querlauf. HTML gegengeprüft (keine offenen Elemente), CRLF der Dateien erhalten.

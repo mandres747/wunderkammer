@@ -69,3 +69,34 @@ Nachgezogen in beiden Sprachen:
   tatsächliche Modell – Gratis (1 Palast, Begriffe) + Vollversion 2,99 € einmalig, Preis gegen `store/eintrag.md`
   und die Play-Produktseite `vollversion` abgeglichen.
 - FAQ „Wann erscheint Kopfkarte?“ gestrichen (beantwortet durch den Badge/„gibt es jetzt“).
+
+## 05.12.2026: der App Store ist nachgezogen (DE + EN)
+
+**Anlass:** Durchsicht der Wunderkammer nach der iOS-Einreichung von Wortgenau. Dabei
+gemessen, welche Seite ein App-Store-Abzeichen trägt und welche App laut `_ios/apps.json`
+live ist. Von elf Seiten fehlte es bei zweien – hier und bei Zunft der Sechs.
+
+**Gegenprobe vor der Änderung, öffentlich und ohne Anmeldung** (iTunes-Lookup,
+`https://itunes.apple.com/lookup?id=6821131720&country=de`): Kopfkarte steht seit dem **03.12.2026** im App Store, Fassung **0.3.0**, ab iOS 16, gratis, Deutsch und Englisch.
+
+**Geändert (DE + EN):**
+
+- Apple-Abzeichen neben dem von Play, an beiden Stellen (Held und Abschluss),
+  in einem `.badges`-Rahmen wie auf den übrigen Seiten.
+- **Die FAQ war überholt:** »Die iPhone- und iPad-Fassung ist in Arbeit und wird gerade
+  getestet.« Jetzt mit Datum und Verweis.
+- Titel und JSON-LD (`operatingSystem`) nennen beide Plattformen.
+- Der Hinweis unter den Abzeichen sagte »Für Android-Handys und -Tablets«.
+- Die Gerätewechsel-FAQ kannte nur die Android-Sicherung – jetzt beide, iCloud mitgenannt,
+  und der Kauf ist als an den jeweiligen Laden gebunden benannt.
+- Das Preis-Kleingedruckte sagte »der Preis, den **Google Play** beim Kauf anzeigt« –
+  jetzt »der jeweilige Laden«. Die genannten 2,99 € gelten in beiden Läden
+  (`kopfkarte/docs/ENDABNAHME.md` E8: »Preis 2,99 €, de-DE und en-US«).
+
+**Prüfpunkt 4 (inhaltlich wahr):** Maßstab war der ausgelieferte Apple-Store-Text
+(`kopfkarte/store/appstore/de-DE/description.txt`). Der Vergleich mit dem Play-Text ergab genau **einen** Unterschied: den Preissatz (Play nennt den Betrag, Apple nicht). Der Funktionsumfang
+ist derselbe – deshalb steht dieser Satz jetzt in der FAQ.
+
+**Gesehen, nicht nur gebaut:** beide Seiten lokal ausgeliefert und im Browser gemessen –
+Play-Abzeichen 220 px breit, 85 px hoch, Apple-Abzeichen daneben, beide Bilder geladen, kein
+Querlauf. HTML gegengeprüft (keine offenen Elemente), CRLF der Dateien erhalten.

@@ -103,8 +103,11 @@ h1 { font-size: clamp(3.4rem, 13vw, 6.4rem); letter-spacing: -0.01em; }
   display: grid; place-items: center; font: 700 0.85rem/1 Alegreya, serif; color: var(--tinte); }
 .legende li:first-child::before { background: var(--weg); border-color: var(--weg); color: var(--auf-weg); }
 
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
 .badge { display: inline-block; width: 220px; }
 .badge img { width: 100%; }
+.badge--apple { width: auto; display: inline-flex; align-items: center; padding: 15px 0; }
+.badge--apple img { height: 56px; width: auto; }
 .hinweis { color: var(--leise); font-size: 1rem; margin-top: 14px; max-width: 34em; }
 
 /* Kartenbogen mit Doppelrahmen */
