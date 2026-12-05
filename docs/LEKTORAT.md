@@ -37,3 +37,42 @@ Malfeld, Einsatz), ebenso Datenschutz und Impressum. Nenne drei ohne Screenshot,
 Telefonbilder gibt.
 
 **Bewusst belassen:** Markenhinweis im Wortlaut von Google („Google Play-Logo“).
+
+## 2026-12-05 – Wortgenau-Werbeseite, beide Plattformen (DE + EN)
+
+**Anlass:** Nachfrage, ob die Wunderkammer für iOS 1.1.1 nachzuziehen war. War sie
+nicht – die Seiten tragen nirgends eine Versionsnummer, die Apple-Abzeichen stehen
+seit dem 03.12. (`22cb772`), und die zwei Änderungen von 1.1.1 (Gutenberg-Marken,
+Rückfrage vor dem Entfernen) berühren keine Aussage der Seite. Beim Nachsehen fiel
+aber auf, was der Umbau auf zwei Plattformen am 03.12. liegen gelassen hatte.
+
+**Umfang:** `seiten/wortgenau/index.html`, `seiten/wortgenau/en/index.html`.
+
+**Der Kern:** Seit dem 03.12. gilt die Seite für Android *und* iOS (`<title>`,
+`operatingSystem: [Android, iOS]`, Abzeichen beider Läden) – die Funktionslisten
+waren aber noch die der Android-Seite. Prüfpunkt 4 des Endlektorats (»jede
+Behauptung stimmt mit dem Code überein«) war damit für iPhone-Leser verletzt.
+Maßstab war nicht die Vermutung, sondern der **ausgelieferte Apple-Store-Text**
+(`wortgenau/store/appstore/de-DE/description.txt`), der genau diese drei Punkte
+bewusst wegließ, und der Code dahinter.
+
+| Befund | Beleg | Berichtigt zu |
+|---|---|---|
+| »Artikel aus jeder App teilen oder eine URL einfügen« (gratis) | iOS nimmt nichts per Teilen an: `ACTION_SEND` nur in `app/src/main/java/com/wortgenau/app/MainActivity.kt`, in `shared/src/iosMain/…/Systemdialoge.ios.kt` steht nur `UIActivityViewController`, also Teilen **nach draußen**. Apple-Text: »Eine URL einfügen« | »Eine URL einfügen – auf Android außerdem Artikel aus jeder App teilen« |
+| »Steuerung über die Lautstärketasten« (barrierefrei) | `KEYCODE_VOLUME` nur in `MainActivity.kt`; im Apple-Text nicht aufgeführt | »… (Android)« |
+| »TalkBack«, zweimal je Sprache | auf iOS heißt der Bildschirmleser VoiceOver; die Store-Texte unterscheiden das seit 1.1.0 (`store/appstore/…` VoiceOver, `store/play/…` TalkBack), die Seite nicht | »TalkBack und VoiceOver« bzw. »der Bildschirmleser mit eigenen Aktionen« |
+| FAQ: »mit zwei Unterschieden« – und der Hinweis unter den Abzeichen verlinkt sie als die ganze Auskunft | es sind vier: Vorlesen, EPUB-Ordner, Teilen-Aufnahme, Lautstärketasten | »vier Unterschieden«, alle vier benannt; Hinweiszeile mitgezählt |
+| Vokabelblitz fehlte **ganz** (null Treffer für »Vokabel«) | beide Store-Texte bewerben ihn seit 1.1.0; `Freemium.FREE_PACK_WORDS = 50` | je eine Zeile in Gratis und Vollversion, Wortlaut aus dem ausgelieferten Play-Text |
+
+Mitgezogen, weil derselbe Fehler: die Zielgruppenkarte »Artikel-Leser« (beschrieb
+den Weg per Teilen als den einen Weg), »Bücherwürmer« und »Wer anders besser
+liest« (EPUB-Ordner, TalkBack, Lautstärketasten), die Preiskarte »Gratis«
+(»Teilen«) und die FAQ »Welche Dateien kann ich öffnen?« (»geteilten Text«).
+Je 13 Ersetzungen in DE und EN, jede mit genau einem Treffer, CRLF erhalten,
+HTML gegengeprüft (keine offenen Elemente).
+
+**Bewusst belassen:** Die Angabe »Vorgelesen wird mit der Sprachausgabe des
+Systems« bleibt als Unterschied stehen, obwohl Android ebenfalls die
+System-Sprachausgabe nutzt – sie stand vor diesem Durchgang schon da und ist keine
+falsche Zusage. Das `installUrl` im JSON-LD nennt weiterhin nur Play; falsch ist
+das nicht, nur unvollständig, und schema.org sieht dort ein Feld vor.
