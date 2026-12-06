@@ -85,6 +85,11 @@ p { margin: 0 0 0.9em; }
 }
 .aufkleber--pink { background: var(--pink); }
 .aufkleber--weiss { background: #fff; }
+.aufkleber.klein { padding: 0.05em 0.5em; font-size: 0.78rem; border-radius: 7px; vertical-align: 0.15em; box-shadow: none; }
+
+.spielarten-liste { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.spielarten-liste li { line-height: 1.45; }
+.spielarten-liste strong { color: var(--pink-text); }
 
 /* ---------- Kopf ---------- */
 .kopf { padding: 14px 0; }
