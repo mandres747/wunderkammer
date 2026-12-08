@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glasleger – a puzzle made of stained glass, for Android and iPhone</title>
+<meta name="description" content="Lay translucent glass over glass until the window picture is right: yellow over blue gives green. Seven levels, your own photos as glass, no ads.">
+<!-- Not public in the stores yet (closed test, in review at Apple): do not index. Remove on release. -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://glasleger.wunderkammer-apps.de/en/">
+<link rel="alternate" hreflang="de" href="https://glasleger.wunderkammer-apps.de/">
+<link rel="alternate" hreflang="en" href="https://glasleger.wunderkammer-apps.de/en/">
+<link rel="alternate" hreflang="x-default" href="https://glasleger.wunderkammer-apps.de/">
+<meta name="theme-color" content="#F2F3F1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15181A" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../bilder/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../bilder/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../bilder/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wunderkammer Apps">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:title" content="Glasleger – a puzzle made of stained glass">
+<meta property="og:description" content="Lay translucent glass over glass until the window picture is right. Yellow over blue gives green.">
+<meta property="og:url" content="https://glasleger.wunderkammer-apps.de/en/">
+<meta property="og:image" content="https://glasleger.wunderkammer-apps.de/bilder/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Gothic tracery window in a dark frame with one yellow and one blue lancet and a green rose above, beside the wordmark “Glasleger” and the line “Yellow over blue gives green”.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../schrift/faustina-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../stil.css">
+<!-- installUrl is deliberately absent while the app is not public in the stores. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Glasleger","operatingSystem":["Android","iOS"],"applicationCategory":"GameApplication","inLanguage":["en","de"],"url":"https://glasleger.wunderkammer-apps.de/en/","image":"https://glasleger.wunderkammer-apps.de/bilder/icon-192.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Wunderkammer Apps","url":"https://wunderkammer-apps.de/"}}
+</script>
+</head>
+<body>
+<a class="ueberspringen" href="#inhalt">Skip to content</a>
+
+<header class="kopf">
+  <div class="huelle">
+    <a class="marke" href="./"><img src="../bilder/icon-192.png" alt="" width="36" height="36">Glasleger</a>
+    <nav aria-label="Page navigation">
+      <ul>
+        <li><a href="#so-gehts">How it works</a></li>
+        <li><a href="#erwartet">What to expect</a></li>
+        <li><a href="#preise">Price</a></li>
+        <li><a href="#fragen">Questions</a></li>
+        <li class="immer"><a class="sprache" href="../" hreflang="de" lang="de">Deutsch</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+<section class="held" aria-labelledby="titel">
+  <div class="huelle">
+    <div class="held-text">
+      <p class="gattung mono">Stained glass</p>
+      <h1 id="titel">Glasleger</h1>
+      <div class="doppel"></div>
+      <p class="versprechen">You are the glazier. In your workshop, windows are put back together from glass that was taken out somewhere else. Every pane already brings its own colour; your work is to find the place where each one belongs.</p>
+      <ul class="fakten" aria-label="At a glance">
+        <li>Free to start</li>
+        <li>No ads</li>
+        <li>No subscription</li>
+        <li>No account</li>
+        <li>Plays offline</li>
+      </ul>
+      <div class="bald" role="note">
+        <p class="bald-titel">Coming soon</p>
+        <p>Glasleger is finished and in testing – a closed test on Google Play, in review at Apple. As soon as the game is in the stores, you will find the links here.</p>
+      </div>
+      <!-- Switch on instead of the “Coming soon” box when the game is released:
+      <a class="badge" href="https://play.google.com/store/apps/details?id=de.glasleger.app&amp;hl=en"><img src="../bilder/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play"></a>
+      <a class="badge" href="https://apps.apple.com/app/id0000000000"><img src="../bilder/apple-appstore-badge-en.svg" width="120" height="40" alt="Download on the App Store"></a>
+      -->
+      <p class="hinweis">For Android phones and tablets running Android 10 or later, and for iPhone and iPad running iOS 16 or later. In English and German.</p>
+    </div>
+
+  <div class="werkbank" data-werkbank
+       data-offen="The right pane is already there – just not yet in the right orientation. Turning and flipping will get it there."
+       data-fertig="The blend is right: yellow over blue gives green, yellow over red gives orange."
+       data-farbnamen='["empty","yellow","blue","green","red","orange","violet","dark"]'
+       role="group" aria-labelledby="probe-titel">
+    <span class="passer" aria-hidden="true"></span>
+    <p class="werkbank-kopf"><span class="mono">Glasleger ◇</span> <span class="mono" id="probe-titel">One field to try</span></p>
+    <div class="tisch">
+      <div class="rechnung">
+      <figure class="platz">
+        <div class="scheibe scheibe--klein" data-scheibe="a" data-ansage="Pane 1" role="img" aria-label="Pane 1">
+          <span class="zelle" style="background:#EECA39"></span><span class="zelle" style="background:#EECA39"></span>
+          <span class="zelle" style="background:#FBFAF4"></span><span class="zelle" style="background:#EECA39"></span>
+        </div>
+        <figcaption>Pane 1</figcaption>
+      </figure>
+      <span class="zeichen" aria-hidden="true">+</span>
+      <figure class="platz">
+        <div class="scheibe scheibe--klein" data-scheibe="b" data-ansage="Pane 2" role="img" aria-label="Pane 2">
+          <span class="zelle" style="background:#2D6DAF"></span><span class="zelle" style="background:#C0392C"></span>
+          <span class="zelle" style="background:#FBFAF4"></span><span class="zelle" style="background:#FBFAF4"></span>
+        </div>
+        <figcaption>Pane 2</figcaption>
+      </figure>
+      <span class="zeichen" aria-hidden="true">=</span>
+      <figure class="platz">
+        <div class="scheibe scheibe--klein scheibe--fertig" data-scheibe="m" data-ansage="The blend" role="img" aria-label="The blend">
+          <span class="zelle" style="background:#2B5829"></span><span class="zelle" style="background:#B62E0A"></span>
+          <span class="zelle" style="background:#FBFAF4"></span><span class="zelle" style="background:#EECA39"></span>
+        </div>
+        <figcaption>gives</figcaption>
+      </figure>
+      </div>
+      <figure class="platz platz--ziel">
+        <div class="scheibe scheibe--klein" data-scheibe="z" data-ansage="The target" role="img" aria-label="The target">
+          <span class="zelle" style="background:#2B5829"></span><span class="zelle" style="background:#B62E0A"></span>
+          <span class="zelle" style="background:#FBFAF4"></span><span class="zelle" style="background:#EECA39"></span>
+        </div>
+        <figcaption>Target</figcaption>
+      </figure>
+    </div>
+    <div class="griffe">
+      <button class="knopf" type="button" data-griff="drehen" hidden>↻ Turn</button>
+      <button class="knopf" type="button" data-griff="wenden" hidden>⇄ Flip</button>
+    </div>
+    <p class="meldung" aria-live="polite" data-meldung>The blend is right: yellow over blue gives green, yellow over red gives orange.</p>
+    <p class="werkbank-fuss">A single field, simplified so you can try it. In the game, four to nine of them sit in one lead frame, and every pane in the tray has to be used up. The colours here are calculated, not chosen, exactly as they are in the game: stained glass multiplies.</p>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt abschnitt--blatt" id="so-gehts" aria-labelledby="h-so">
+  <div class="huelle">
+    <h2 id="h-so">How it works</h2>
+    <p class="vorspann">Nothing is hidden. The target picture lies open beside the board, and you can see at any moment which colour a field is still missing. What takes effort is the transfer – eight orientations per pane, and only one of them fits.</p>
+    <ol class="schritte">
+      <li><h3>Two panes on the light table</h3><p>The panes are translucent. Lay two on top of each other and their colours blend: yellow over blue gives green, yellow over red gives orange.</p></li>
+      <li><h3>Turn and flip</h3><p>A pane is laid exactly as it lies. If the colour fits but the orientation does not, the game says so – turning and flipping will get it there. You can separate them again at any time.</p></li>
+      <li><h3>Until the window stands</h3><p>A window is done when every field shows its target picture <em>and</em> no pane is left over. The two only work out together – which is why the tray is a statement, not an offer.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="abschnitt" id="erwartet" aria-labelledby="h-erwartet">
+  <div class="huelle">
+    <h2 id="h-erwartet">What to expect</h2>
+    <div class="raster">
+      <article><h3>Seven levels, and none is merely bigger</h3><p>From the first picture to the master window it is not the number of fields that grows but what you have to hold in your head: more blends, more orientation work, fields made of three panes. Each level teaches exactly one new thing.</p></article>
+      <article><h3>A hint that does not play for you</h3><p>It names the field first – and usually one where only a single move is possible anyway. Only on a second tap does it show the panes. Anyone who never needs it never sees it.</p></article>
+      <article><h3>Your own picture</h3><p>A photo from your gallery becomes a window – not as an image but in its colours: the picture is reduced to eight glass colours and turned into a target. The photo itself is never stored.</p></article>
+      <article><h3>The cullet book</h3><p>Every solved picture is kept and can be opened again. Nothing is counted and nothing is completed: any number of pictures can lie under each shelf.</p></article>
+      <article><h3>The Window of the Day</h3><p>The same window for everyone, every day – the first picture on Mondays, the master window on Sundays. No streaks, no chains. A missed day is missed, and nobody tells you.</p></article>
+      <article><h3>A story alongside</h3><p>Between the windows lie pages from the workshop: the writing on the crate, Rike, who brings the glass, and Veit, who leads the finished window. All of it readable, none of it in the way.</p></article>
+      <article><h3>Without colour vision too</h3><p>The eight glass colours differ not only in hue but in shape: every primary colour draws its own figure. Plus countable colour dots, full screen reader announcements and a layout that does not break at large text sizes.</p></article>
+      <article><h3>Light and dark</h3><p>In dark mode it is not the glass that darkens, but the workshop: the window keeps its pale ground and glows like a pane in front of a light box.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt abschnitt--blatt" id="bilder" aria-labelledby="h-bilder">
+  <div class="huelle">
+    <h2 id="h-bilder">What it looks like</h2>
+    <ul class="galerie" tabindex="0" aria-label="Screenshots from a phone">
+      <li><figure><img src="../bilder/en-01-fenster-360.webp" srcset="../bilder/en-01-fenster-360.webp 360w, ../bilder/en-01-fenster-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="Level 3, “Blend”: a window of four fields in a dark lead frame, two of them already filled, with the small target picture beside it. Below, the tray with four panes and the light table."><figcaption>Yellow over blue gives green.</figcaption></figure></li>
+      <li><figure><img src="../bilder/en-02-lichttisch-360.webp" srcset="../bilder/en-02-lichttisch-360.webp 360w, ../bilder/en-02-lichttisch-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="The light table with two panes side by side, an equals sign and the blended pane; below them the handles “Turn” and “Flip” and the filled button “Join”."><figcaption>Mix first, then lay.</figcaption></figure></li>
+      <li><figure><img src="../bilder/en-03-abschluss-360.webp" srcset="../bilder/en-03-abschluss-360.webp 360w, ../bilder/en-03-abschluss-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="The finished window set into Gothic tracery with a pointed arch, two yellow lancets and a green and blue rose. Below it: “Veit has leaded it. 7 moves – and the glass sits where it belongs.”"><figcaption>In the end, a window.</figcaption></figure></li>
+      <li><figure><img src="../bilder/en-04-meisterfenster-360.webp" srcset="../bilder/en-04-meisterfenster-360.webp 360w, ../bilder/en-04-meisterfenster-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="Level 7, “Master window”: an empty board of nine fields with the target picture beside it, below a tray of thirteen panes and a light table for up to three."><figcaption>Seven levels – and none of them is merely bigger.</figcaption></figure></li>
+      <li><figure><img src="../bilder/en-05-eigenes-bild-360.webp" srcset="../bilder/en-05-eigenes-bild-360.webp 360w, ../bilder/en-05-eigenes-bild-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="A window whose panes were blended from a photo of your own: grids of yellow, blue and red figures. Above the board the line “No house – the colours are yours.”"><figcaption>Your photo as glass: its colours, not its likeness.</figcaption></figure></li>
+      <li><figure><img src="../bilder/en-06-bruchbuch-360.webp" srcset="../bilder/en-06-bruchbuch-360.webp 360w, ../bilder/en-06-bruchbuch-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="The “Cullet book” page: at the top the opened crate with twelve numbered compartments, three of them empty; below, lines read from Rike and Veit and the shelf of solved pictures."><figcaption>The crate empties, the shelf fills.</figcaption></figure></li>
+      <li><figure><img src="../bilder/en-07-kapitelblatt-360.webp" srcset="../bilder/en-07-kapitelblatt-360.webp 360w, ../bilder/en-07-kapitelblatt-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="A chapter page with a clerestory of four pointed-arch lights, each holding a diamond pane, above the writing on the crate: “Glass from windows that were taken down elsewhere.”"><figcaption>And a chapter to read.</figcaption></figure></li>
+      <li><figure><img src="../bilder/en-08-dunkel-360.webp" srcset="../bilder/en-08-dunkel-360.webp 360w, ../bilder/en-08-dunkel-720.webp 720w" sizes="(min-width: 1120px) 250px, (min-width: 760px) 25vw, 200px" width="360" height="640" loading="lazy" decoding="async" alt="The same window in dark mode: the workshop around it is almost black, while the window keeps its pale ground and glows as if lit from behind."><figcaption>In the dark it is not the glass that darkens, but the workshop.</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="abschnitt" id="fuer-wen" aria-labelledby="h-fuerwen">
+  <div class="huelle">
+    <h2 id="h-fuerwen">Who it is for</h2>
+    <div class="raster">
+      <article><h3>If you like to think</h3><p>All the information lies open. The best strategy is therefore not trial and error but deduction: which pane can only go here?</p></article>
+      <article><h3>If you want quiet</h3><p>No clock, no moves running out, no notifications. You can undo every move and stop at any time – your progress stays as it is.</p></article>
+      <article><h3>If you like beautiful things</h3><p>Every solved picture is a window of ornamental glass, and each one gets its tracery at the end. What you have laid, you can look at again later.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt abschnitt--blatt" id="preise" aria-labelledby="h-preise">
+  <div class="huelle">
+    <h2 id="h-preise">What is free – and what costs</h2>
+    <p class="vorspann">No ads, no subscription, no consumables. No hint packs, no energy, no account. Start free, buy once.</p>
+    <div class="preise">
+      <div class="preis-spalte">
+        <h3>Free</h3>
+        <ul>
+          <li>The first crate with its twelve motifs</li>
+          <li>All seven levels</li>
+          <li>Your own photos as glass</li>
+          <li>The Window of the Day</li>
+          <li>The cullet book</li>
+          <li>Unlimited windows</li>
+          <li>The whole of chapter one</li>
+        </ul>
+      </div>
+      <div class="preis-spalte">
+        <h3>The second crate</h3>
+        <table class="preisliste">
+          <tr><th scope="row">One-time purchase<small>Twelve more pieces of glass and eight pages of story – the written chapters from the second one on. No subscription, no follow-up costs.</small></th><td class="betrag">$3.69</td></tr>
+        </table>
+        <p class="kleingedruckt">Price in the United States (in Germany €3.99), as of December 2026, before release. The price the store shows at checkout is binding.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt" id="fragen" aria-labelledby="h-fragen">
+  <div class="huelle">
+    <h2 id="h-fragen">Questions</h2>
+    <div class="fragen">
+      <details><summary>When is the game released?</summary><div><p>Glasleger is finished and in testing: a closed test on Google Play, in review at Apple. There is no date yet – when the game reaches the stores, the links will be here on this page.</p></div></details>
+      <details><summary>Do I need an internet connection?</summary><div><p>Not to play. The windows are calculated on your device, there is no account and no sign-up. Only the purchase needs a short connection to the store.</p></div></details>
+      <details><summary>Is there an iPhone version?</summary><div><p>Yes. Glasleger is built for Android and for iPhone and iPad, from the same source. Both versions are currently in review.</p></div></details>
+      <details><summary>I find colours hard to tell apart.</summary><div><p>Then you read them by their shape: in the glass, every primary colour draws its own figure, and eight blends give eight distinguishable pictures. You can also switch on countable colour dots, one dot per primary colour in every micro-cell. The app will not let you turn both aids off at once.</p></div></details>
+      <details><summary>What happens to my photo?</summary><div><p>It is read, reduced to eight glass colours and let go again. Only the finished target picture is stored – not the photo, and not a copy of it.</p></div></details>
+      <details><summary>Does the app collect data?</summary><div><p>No. No account, no ads, no trackers; the app itself sends nothing. Your progress and your cullet book stay on your device. The details are in the <a href="https://wunderkammer-apps.de/glasleger/" hreflang="de">privacy policy (German)</a>.</p></div></details>
+      <details><summary>I have a new device. Is my purchase gone?</summary><div><p>No. The purchase belongs to your Google or Apple account. On the new device, “Restore purchase” brings it back.</p></div></details>
+      <details><summary>Which languages does the game speak?</summary><div><p>English and German. It follows your device setting.</p></div></details>
+      <details><summary>I found a bug. Where do I report it?</summary><div><p>Write to <a href="mailto:kontakt@wunderkammer-apps.de">kontakt@wunderkammer-apps.de</a> – ideally with the level and picture number shown at the top left of the window.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="abschnitt abschnitt--blatt schluss" aria-labelledby="h-schluss">
+  <div class="huelle">
+    <h2 id="h-schluss">“Nothing is cut in this workshop. What lies here already has its colour.”</h2>
+    <p class="vorspann">Glasleger is coming soon to Google Play and the App Store – the first crate and all seven levels free.</p>
+    <!-- Switch on at release:
+    <a class="badge" href="https://play.google.com/store/apps/details?id=de.glasleger.app&amp;hl=en"><img src="../bilder/google-play-badge-en.png" width="646" height="250" alt="Get it on Google Play" loading="lazy"></a>
+    <a class="badge" href="https://apps.apple.com/app/id0000000000"><img src="../bilder/apple-appstore-badge-en.svg" width="120" height="40" alt="Download on the App Store" loading="lazy"></a>
+    -->
+  </div>
+</section>
+</main>
+
+<footer class="fuss">
+  <div class="huelle">
+    <ul>
+      <li><a href="https://wunderkammer-apps.de/en/">More apps from the Wunderkammer</a></li>
+      <li><a href="https://wunderkammer-apps.de/glasleger/" hreflang="de">App privacy policy (German)</a></li>
+      <li><a href="https://wunderkammer-apps.de/impressum/" hreflang="de">Legal notice and website privacy policy (German)</a></li>
+      <li><a href="mailto:kontakt@wunderkammer-apps.de">Contact</a></li>
+    </ul>
+    <p>This page sets no cookies, loads nothing from other servers and counts no visits.</p>
+    <p>Google Play and the Google Play logo are trademarks of Google LLC. Apple and App Store are trademarks of Apple Inc.</p>
+  </div>
+</footer>
+<script src="../probier.js" defer></script>
+</body>
+</html>

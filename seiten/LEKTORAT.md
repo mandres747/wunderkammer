@@ -2,6 +2,70 @@
 
 Regeln: `Apps/CLAUDE.md`, Abschnitt „Endlektorat der Texte“. Je Seite ein Abschnitt, neuester oben.
 
+## Glasleger – die Seite entsteht, 08.12.2026
+
+**Anlass:** Die App steht im geschlossenen Play-Test und bei Apple in der Prüfung
+(`appstore.py status glasleger`: Version 0.1.0 `WAITING_FOR_REVIEW`, Build 10), hatte
+aber als einzige der drei Werkstatt-Apps keine eigene Seite. Die Karte in „Bald in der
+Sammlung" braucht ein Ziel.
+
+**Umfang:** `seiten/glasleger/index.html` und `seiten/glasleger/en/index.html`, neu;
+dazu `stil.css`, `probier.js` und die Karte auf der Startseite (`index.html`,
+`en/index.html`) sowie die Datenschutzseite im `sitemap.xml`.
+
+**Quelle jeder Aussage** – die Seite erfindet nichts, sie zitiert:
+
+| Aussage | Fundstelle |
+|---|---|
+| Held, „So geht's", Schlusszitat | `strings.xml` `auftakt_wer`/`auftakt_rolle`/`auftakt_regel`/`auftakt_ziel`, Kapitelblatt „Die angefangene Kiste" |
+| Stufen, Tipp, eigenes Bild, Bruchbuch, Fenster des Tages, Barrierefreiheit | `store/de-DE/full_description.txt` bzw. `en-US` |
+| Unterschriften der acht Bilder | `docs/store/SCREENSHOTS.md` (dort gesetzt und vom Nutzer freigegeben) |
+| Android 10, iOS 16 | `app/build.gradle.kts` `minSdk = 29`, `iosApp/project.yml` `iOS: "16.0"` |
+| 3,99 € / $3.69 | `Spiele/faltpuzzle/CLAUDE.md` §Monetarisierung (Play rechnet aus der Basis 3,35 €) |
+| „Keine Mitteilungen" | `app/src/main/AndroidManifest.xml` – keine Benachrichtigungsberechtigung |
+| „Beide Hilfen zusammen abzuschalten verhindert die App" | Befund #811, Sicherung gilt in beide Richtungen |
+
+**Beim Lektorat berichtigt:**
+- „Trennen kostet nichts." → „Getrennt werden darf jederzeit." (EN entsprechend).
+  **`Partie.trenne` läuft mit `zaehltAlsZug = true`** – Trennen *ist* ein Zug, und der
+  Abschlussbildschirm zeigt die Zahl („7 Züge"). Der Satz hätte eine Rechnung versprochen,
+  die die Engine nicht macht. Richtig ist, was dahinter gemeint war: es gibt keine Strafe.
+
+**Am gerenderten Bild berichtigt** (drei Dinge, die im Quelltext nicht zu sehen waren):
+- Das Passerkreuz oben links lag **auf** dem Kolumnentitel – Innenabstand der Werkbank von
+  22 auf 34 px, Titel mit `white-space: nowrap`.
+- Die acht Schirmbilder liefen als Streifen rechts aus dem Satzspiegel (8 × 152 px passen
+  nicht in 1080 px). Ab 760 px stehen sie jetzt in zwei Reihen zu vier.
+- Auf 390 px blieb beim Umbruch ein **Gleichheitszeichen am Zeilenende** stehen und das
+  Ergebnis rutschte allein in die nächste Zeile. Die Rechnung steht dort jetzt senkrecht –
+  wie der Lichttisch in der App.
+
+**Typografie geprüft** (maschinell, `_pruefen.py` und ein Durchgang über den sichtbaren
+Text): deutsche Anführungszeichen „…" (14 Paare), englische "…" (14 Paare), kein ” im
+deutschen Text, Apostroph ’ („So geht's"), Gedankenstrich –, geschütztes Leerzeichen vor €,
+keine Doppel-Leerzeichen, keine geraden Anführungszeichen.
+
+**Gemessen statt behauptet:** `_pruefen.py` rendert beide Sprachen in 390 und 1440 px,
+hell **und** dunkel, dazu den halb bearbeiteten Zustand des Probierfelds – kein Querscroll,
+kein Element über den Rand, genau eine `h1`, kein totes Bild. Kontraste nachgerechnet:
+schlechtester Fall 4,9 : 1 (Blei auf Blatt im Dunkelmodus), AA verlangt 4,5.
+
+**Bewusst belassen:**
+- **`noindex`.** Die App ist nicht öffentlich; die Seite soll vorerst nicht in den Index.
+  Beim Erscheinen entfernen – zusammen mit den Abzeichen, die als Kommentar schon dastehen,
+  und der Unterdomain im `sitemap.xml`.
+- **Kein Store-Abzeichen und kein Store-Link.** Es gibt keinen öffentlichen Eintrag; die
+  Apple-ID steht im Kommentar als `id0000000000` und ist vor dem Einschalten einzusetzen.
+  Dieselbe Begründung wie bei Wortgenau am 30.11.
+- **Das Probierfeld zeigt Farbflächen, nicht das Ornament der App.** Das ist kein
+  Schönheitsfehler, sondern die Regel des Auftaktblatts (Entscheidung 81): *Farbfläche für
+  die Aussage, Ornament fürs Spielfeld.* Im Ornament zeichnet jede Grundfarbe ihre eigene
+  Figur – eine Mischung zeigt beide, und Grün entsteht nur in der Kreuzung. Ein Feld mit der
+  Überschrift „Gelb über Blau ergibt Grün" hätte sonst Gelb mit Flecken gezeigt.
+- **Ohne JavaScript bleibt der gelöste Zustand stehen** und die Griffe bleiben verborgen:
+  dann ist das Feld ein Bild der Regel statt einer Aufgabe. Keine Seite, die ohne Skript
+  kaputt ist.
+
 ## Wortgenau – die Seite nennt jetzt beide Plattformen, 30.11.2026
 
 **Anlass:** Testleser-Befund W5 / APMS #790. Der Apple-Eintrag führt

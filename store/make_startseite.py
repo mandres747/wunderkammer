@@ -29,7 +29,7 @@ INK = (28, 38, 48)
 
 # App-Kuerzel = Unterdomain; Icons und Screenshots kommen aus den fertigen App-Seiten.
 APPS = ["deepwave", "lesepfadfinder", "mancala", "nennedrei", "wortgenau", "malfeld",
-        "kopfkarte", "zunft", "muehlenarchiv", "einsatz", "kerbe"]
+        "kopfkarte", "zunft", "muehlenarchiv", "einsatz", "kerbe", "glasleger"]
 SCREENS = {  # nur Apps, die bei Google Play stehen
     "deepwave": "telefon-de-01", "lesepfadfinder": "telefon-01_entscheidung",
     "mancala": "telefon-de-2", "nennedrei": "telefon-1_spiel",

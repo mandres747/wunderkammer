@@ -1,0 +1,224 @@
+/* Glasleger – Bleifassung (Richtung A, entschieden 22.11.2026, Spiele/faltpuzzle/CLAUDE.md)
+   Das H-Profil, das Scheiben zusammenhält: Doppelhaarlinie, Gehrung, Lötpunkt, Passerkreuze.
+   UNBUNT, kein Farbton – die einzigen gesättigten Farben sind die acht Mischfarben des Spiels.
+   Sie sind Mechanik, nicht Schmuck; eine Markenfarbe daneben sähe aus wie ein Spielzustand.
+   0-px-Ecken, Doppellinien statt Schatten, Auswahl = dickere Fassung statt Farbfläche.
+   Schriften lokal (OFL): Faustina + Hanken Grotesk + Spline Sans Mono. Keine Fremdabrufe.
+
+   Die Dunkelmodus-Regel der App gilt hier genauso: Im Dunkeln wird nicht das Glas dunkel,
+   sondern die Werkstatt. Alles, was AUF dem hell gebliebenen Glas liegt, nimmt eine feste
+   dunkle Farbe und nie eine aus den Variablen – sonst ist das Blei auf hellem Glas unsichtbar. */
+
+@font-face { font-family: "Faustina"; font-weight: 600; font-display: swap; src: url("schrift/faustina-semibold.woff2") format("woff2"); }
+@font-face { font-family: "Faustina"; font-weight: 700; font-display: swap; src: url("schrift/faustina-bold.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400; font-display: swap; src: url("schrift/hankengrotesk-regular.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 600; font-display: swap; src: url("schrift/hankengrotesk-semibold.woff2") format("woff2"); }
+@font-face { font-family: "Spline Sans Mono"; font-weight: 400; font-display: swap; src: url("schrift/splinesansmono-regular.woff2") format("woff2"); }
+
+:root {
+  --zink: #F2F3F1;       /* Grund */
+  --flaeche: #FBFBFA;    /* Blatt */
+  --werkbank: #E8EAE7;   /* eine Stufe tiefer – nur der Spielort, nicht die Blätter */
+  --tinte: #1E2224;
+  --leise: #565C5E;
+  --blei: #5A6063;
+  --linie: #C9CCC9;
+  --fuss-grund: #15181A;
+  --fuss-text: #E6E7E4;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --zink: #15181A;     /* Werkstatt bei Nacht */
+    --flaeche: #1F2325;
+    --werkbank: #101314;
+    --tinte: #E6E7E4;
+    --leise: #A6ACAE;
+    --blei: #8A9093;
+    --linie: #333A3C;
+    --fuss-grund: #0B0D0E;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0; background: var(--zink); color: var(--tinte); overflow-x: hidden;
+  font: 400 1.0625rem/1.62 "Hanken Grotesk", system-ui, sans-serif;
+  font-variant-numeric: lining-nums;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--tinte); font-weight: 600; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 3px; }   /* Betonung aus Linienstärke, nicht aus Farbe */
+:focus-visible { outline: 3px solid var(--tinte); outline-offset: 3px; }
+
+h1, h2, h3 { font-family: Faustina, Georgia, serif; font-weight: 700; line-height: 1.1; }
+h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); margin: 0 0 0.5em; }
+/* Doppelhaarlinie unter Abschnittstiteln – die Fassung, zweidimensional */
+h2::after {
+  content: ""; display: block; width: 120px; height: 5px; margin-top: 12px;
+  border-top: 1px solid var(--blei); border-bottom: 1px solid var(--blei);
+}
+.schluss h2::after { margin-inline: auto; }
+h3 { font-size: 1.2rem; font-weight: 600; margin: 0 0 0.35em; }
+p { margin: 0 0 0.9em; }
+.mono {
+  font-family: "Spline Sans Mono", ui-monospace, monospace; font-size: 0.82rem;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--leise);
+}
+
+.huelle { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.ueberspringen { position: absolute; left: -999px; top: 8px; z-index: 10; background: var(--flaeche); border: 1.5px solid var(--tinte); padding: 8px 12px; }
+.ueberspringen:focus { left: 8px; }
+
+/* ---------- Kopf ---------- */
+.kopf { padding: 12px 0; border-bottom: 1px solid var(--linie); }
+.kopf .huelle { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.marke { display: flex; align-items: center; gap: 10px; font: 700 1.3rem/1 Faustina, serif; color: var(--tinte); text-decoration: none; white-space: nowrap; }
+.marke img { width: 36px; height: 36px; border: 1.5px solid var(--blei); }
+.kopf nav ul { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; align-items: center; }
+.kopf nav a { color: var(--tinte); font-weight: 600; text-decoration: none; display: inline-block; padding: 10px 0; }
+.kopf nav a:hover { text-decoration: underline; }
+.kopf nav .sprache { border: 1.5px solid var(--blei); padding: 8px 12px; }
+@media (max-width: 860px) { .kopf nav li:not(.immer) { display: none; } }
+
+/* ---------- Held ---------- */
+.held { padding: 40px 0 60px; }
+.held .huelle { display: grid; gap: 44px; align-items: start; }
+@media (min-width: 960px) { .held .huelle { grid-template-columns: 1fr 1fr; align-items: center; } }
+.gattung { margin: 0 0 10px; }
+.held h1 { font-size: clamp(2.6rem, 11vw, 4.8rem); margin: 0 0 6px; }
+@media (min-width: 960px) { .held h1 { font-size: clamp(3rem, 5.4vw, 4.8rem); } }
+.held h1 + .doppel { width: 100%; max-width: 420px; height: 5px; margin: 0 0 22px; border-top: 1px solid var(--blei); border-bottom: 1px solid var(--blei); }
+.versprechen { font-family: Faustina, serif; font-size: clamp(1.2rem, 2.4vw, 1.45rem); line-height: 1.45; max-width: 26em; }
+.fakten { display: flex; flex-wrap: wrap; gap: 8px 22px; list-style: none; padding: 0; margin: 0 0 26px; }
+.fakten li { font-weight: 600; padding-left: 15px; position: relative; }
+.fakten li::before { content: ""; position: absolute; left: 0; top: 0.42em; width: 7px; height: 7px; background: var(--blei); transform: rotate(45deg); }  /* Lötpunkt */
+.bald { background: var(--flaeche); border: 1.5px solid var(--blei); padding: 16px 18px 6px; max-width: 32em; }
+.bald-titel { font: 700 1.2rem/1.25 Faustina, serif; margin-bottom: 0.35em; }
+.badge { display: inline-block; margin-right: 10px; }
+.badge img { width: 220px; height: auto; }
+.hinweis { font-size: 0.95rem; color: var(--leise); margin-top: 14px; }
+
+/* ---------- Werkbank: das Probierfeld ---------- */
+/* Der Spielschirm steht auf der Werkbank und ist ein Ort, kein Blatt – deshalb
+   als einziger Block eine Stufe tiefer als Zink, mit Passerkreuzen am Rand. */
+.werkbank { position: relative; background: var(--werkbank); border: 1.5px solid var(--blei); padding: 34px 28px 30px; }
+.werkbank::before, .werkbank::after,
+.werkbank > .passer::before, .werkbank > .passer::after {
+  content: ""; position: absolute; width: 13px; height: 13px;
+  background:
+    linear-gradient(var(--blei), var(--blei)) 6px 0 / 1px 13px no-repeat,
+    linear-gradient(var(--blei), var(--blei)) 0 6px / 13px 1px no-repeat;
+}
+.werkbank::before { left: 7px; top: 7px; }
+.werkbank::after { right: 7px; top: 7px; }
+.werkbank > .passer::before { left: 7px; bottom: 7px; }
+.werkbank > .passer::after { right: 7px; bottom: 7px; }
+.werkbank-kopf { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; margin: 0 0 18px; padding-bottom: 10px; border-bottom: 1px solid var(--linie); }
+.werkbank-kopf span { white-space: nowrap; }
+
+.tisch { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 20px; margin-bottom: 18px; }
+.rechnung { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 12px; }
+.tisch .zeichen { font: 400 1.4rem "Spline Sans Mono", monospace; color: var(--leise); }
+.platz { margin: 0; text-align: center; }
+.platz .scheibe { margin-inline: auto; }
+/* Auf dem Telefon steht die Rechnung senkrecht – wie der Lichttisch in der App.
+   Waagerecht umgebrochen bliebe sonst ein Gleichheitszeichen am Zeilenende stehen
+   und das Ergebnis rutschte allein in die nächste Zeile. */
+@media (max-width: 560px) { .rechnung { flex-direction: column; } }
+.platz figcaption { margin-top: 8px; font-family: "Spline Sans Mono", monospace; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--leise); }
+/* Das Ziel steht neben der Rechnung, durch eine Haarlinie abgesetzt – und rutscht
+   auf schmalen Schirmen darunter, dann liegt die Linie waagerecht. Eine Linie, die
+   beim Umbruch stehenbleibt, wo sie war, ist ein Strich ohne Aussage. */
+.platz--ziel { padding-left: 20px; border-left: 1px solid var(--linie); }
+@media (max-width: 560px) {
+  .platz--ziel { width: 100%; padding: 16px 0 0; border-left: 0; border-top: 1px solid var(--linie); }
+}
+
+/* Eine Scheibe: vier Mikro-Zellen in einer Bleifassung. Das Glas bleibt auch im
+   Dunkelmodus hell, also sind Fassung und Fugen hier fest dunkel – nie aus --tinte. */
+.scheibe {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px;
+  width: 92px; height: 92px; padding: 3px; background: #5A6063;
+  border: 2px solid #3D4345; outline: 1px solid #FBFAF4; outline-offset: -4px;
+}
+.scheibe--klein { width: 68px; height: 68px; }
+.scheibe .zelle { background: #FBFAF4; }
+.scheibe--fertig { border-width: 4px; border-color: #1E2224; }   /* Auswahl = dickere Fassung */
+
+.griffe { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.knopf {
+  font: 600 1rem/1.2 "Hanken Grotesk", sans-serif; min-height: 48px; padding: 10px 18px;
+  background: var(--flaeche); color: var(--tinte); border: 1.5px solid var(--blei); border-radius: 0; cursor: pointer;
+}
+.knopf:hover { border-color: var(--tinte); border-width: 2.5px; padding: 9px 17px; }
+.knopf--voll { background: var(--tinte); color: var(--zink); border-color: var(--tinte); }
+.meldung { min-height: 3em; margin: 0 0 10px; }
+.meldung b { font-family: Faustina, serif; font-weight: 700; }
+.werkbank-fuss { font-size: 0.88rem; color: var(--leise); margin: 0; padding-top: 12px; border-top: 1px solid var(--linie); }
+
+/* ---------- Abschnitte ---------- */
+.abschnitt { padding: 58px 0; }
+.abschnitt--blatt { background: var(--flaeche); border-block: 1px solid var(--linie); }
+.vorspann { font-size: 1.1rem; max-width: 42em; color: var(--leise); margin-bottom: 30px; }
+.raster { display: grid; gap: 28px 34px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.raster article { padding-top: 14px; border-top: 1px solid var(--blei); }
+.raster article::before { content: ""; display: block; width: 100%; height: 0; margin-top: -11px; margin-bottom: 11px; border-top: 1px solid var(--blei); }
+
+/* So geht's: drei Schritte, Nummer in der Mono */
+.schritte { list-style: none; padding: 0; margin: 0; display: grid; gap: 28px 34px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); counter-reset: s; }
+.schritte li { position: relative; padding-top: 38px; border-top: 1px solid var(--blei); }
+.schritte li::before { content: ""; position: absolute; left: 0; right: 0; top: 4px; border-top: 1px solid var(--blei); }
+.schritte li::after {
+  counter-increment: s; content: counter(s); position: absolute; top: 12px; left: 0;
+  font-family: "Spline Sans Mono", monospace; font-size: 0.85rem; letter-spacing: 0.1em; color: var(--leise);
+}
+
+/* Bildstreifen */
+.galerie { display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 6px 22px; margin: 0 -6px; list-style: none; }
+.galerie li { flex: 0 0 auto; width: 200px; scroll-snap-align: start; }
+/* Acht Bilder passen in keinen Streifen, der ganz zu sehen ist – ab Tabletbreite
+   stehen sie deshalb in zwei Reihen statt halb abgeschnitten am Rand. */
+@media (min-width: 760px) {
+  .galerie { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px 22px; overflow: visible; padding: 6px; }
+  .galerie li { width: auto; }
+}
+figure { margin: 0; }
+.galerie img { border: 1.5px solid var(--blei); }
+.galerie figcaption { margin-top: 10px; font-weight: 600; font-size: 0.95rem; }
+
+/* Preise */
+.preise { display: grid; gap: 34px; align-items: start; }
+@media (min-width: 880px) { .preise { grid-template-columns: 1fr 1.2fr; } }
+.preis-spalte { padding-top: 14px; border-top: 1px solid var(--blei); }
+.preis-spalte::before { content: ""; display: block; width: 100%; height: 0; margin-top: -11px; margin-bottom: 11px; border-top: 1px solid var(--blei); }
+.preise ul { padding-left: 1.2em; margin: 0; }
+.preise li { margin-bottom: 0.4em; }
+.preisliste { width: 100%; border-collapse: collapse; margin: 4px 0 10px; }
+.preisliste th, .preisliste td { text-align: left; padding: 8px 0 12px; border-bottom: 1px solid var(--linie); vertical-align: top; }
+.preisliste th { font-weight: 600; }
+.preisliste td.betrag { text-align: right; white-space: nowrap; padding-left: 16px; font: 700 1.55rem Faustina, serif; }
+.preisliste small { display: block; font-weight: 400; color: var(--leise); font-size: 0.95rem; }
+.kleingedruckt { font-size: 0.92rem; color: var(--leise); }
+
+/* Fragen */
+.fragen { display: grid; max-width: 820px; border-top: 1px solid var(--blei); }
+.fragen details { border-bottom: 1px solid var(--linie); }
+.fragen summary { cursor: pointer; padding: 14px 44px 14px 0; font: 600 1.12rem/1.35 Faustina, serif; list-style: none; position: relative; min-height: 48px; }
+.fragen summary::-webkit-details-marker { display: none; }
+.fragen summary::after { content: "+"; position: absolute; right: 8px; top: 50%; transform: translateY(-50%); font: 400 1.45rem "Spline Sans Mono", monospace; color: var(--leise); }
+.fragen details[open] summary::after { content: "–"; }
+.fragen details > div { padding: 0 0 8px; }
+
+/* Abschluss und Fuß */
+.schluss { text-align: center; }
+.schluss h2 { max-width: 20em; margin-inline: auto; }
+.schluss .vorspann { margin-inline: auto; }
+.fuss { background: var(--fuss-grund); color: var(--fuss-text); padding: 40px 0 34px; }
+.fuss a { color: var(--fuss-text); }
+.fuss ul { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 10px 26px; }
+.fuss li a { display: inline-block; padding: 6px 0; }
+.fuss p { margin: 0 0 8px; font-size: 0.92rem; }
