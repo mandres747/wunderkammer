@@ -216,5 +216,25 @@
   </div>
 </footer>
 <script src="probier.js" defer></script>
+<script>
+/* wunderkammer-utm-weitergabe - Quelle an Play weiterreichen (utm_source -> referrer).
+   Nur Werte aus der Allowlist, Kampagne auf [a-z0-9_-]{1,32} begrenzt.
+   Muster uebernommen von almanach/website/index.html (dort seit 02.11.2026);
+   dort wird die Adresse ersetzt, hier wird nur angehaengt, damit hl= erhalten bleibt. */
+(function () {
+  var erlaubt = ['pinterest', 'facebook', 'presse', 'bluesky', 'sammlerbogen', 'werbeseite'];
+  var felder = new URLSearchParams(location.search);
+  var quelle = felder.get('utm_source');
+  if (!quelle || erlaubt.indexOf(quelle) < 0) return;
+  var kampagne = felder.get('utm_campaign') || 'launch';
+  if (!/^[a-z0-9_-]{1,32}$/.test(kampagne)) kampagne = 'launch';
+  var ziel = encodeURIComponent('utm_source=' + quelle + '&utm_campaign=' + kampagne);
+  var links = document.querySelectorAll('a[href*="play.google.com/store/apps/details"]');
+  for (var i = 0; i < links.length; i++) {
+    if (links[i].href.indexOf('referrer=') >= 0) continue;
+    links[i].href = links[i].href + '&referrer=' + ziel;
+  }
+})();
+</script>
 </body>
 </html>

@@ -1,101 +1,194 @@
 # Wunderkammer – Post-Entwürfe (Bluesky)
 
-Stand 17.11.2026. **Entwürfe, nichts Gesendetes.** Posten bleibt beim Nutzer
-(`MONETARISIERUNG.md` §4.9/§11.4) – ich schlage Inhalt, Bild und Zeitpunkt vor, die
-Freigabe und das Klicken gehören dir. Jeder Entwurf gehört zu einem Anlass aus
-`anlaesse.json`; ist er gepostet, trägt die Sitzung dort `erledigt` nach, und der
-Sitzungsstart hört auf zu erinnern.
+Stand 10.12.2026 (ersetzt die Fassung vom 17.11.). **Entwürfe, nichts Gesendetes.**
+Posten bleibt beim Nutzer (`MONETARISIERUNG.md` §4.9/§11.4) – ich schlage Inhalt, Bild
+und Zeitpunkt vor, die Freigabe und das Klicken gehören dir. Jeder Entwurf gehört zu
+einem Anlass aus `anlaesse.json`; ist er gepostet, trägt die Sitzung dort `erledigt`
+nach, und der Sitzungsstart hört auf zu erinnern.
 
-Bluesky zählt **300 Zeichen** (der Link zählt mit). Die Zeichenzahl unter jedem
-Entwurf ist gemessen, nicht geschätzt.
+Bluesky zählt **300 Zeichen** (der Link zählt mit). Die Zeichenzahl unter jedem Entwurf
+ist gemessen, nicht geschätzt.
 
-Ton nach `MARKETING.md` §3: ruhig, ehrlich, keine Übertreibung, keine künstliche
-Kadenz. Kein Heilversprechen bei Mondraute (`almanach/CLAUDE.md`, Leitplanken) –
-darum steht in jedem Entwurf „mit Quelle“ und nirgends eine Wirkung.
+Ton nach `MARKETING.md` §3: ruhig, ehrlich, keine Übertreibung, keine künstliche Kadenz.
 
 ---
 
-## Anlass `mondraute-start-bluesky` – Startpost Mondraute
+## Vorab: wie groß die Hebelwirkung hier wirklich ist
 
-Mondraute steht seit dem **2. November 2026** bei Google Play
-(`de.mondraute.app`, Android, DE/AT/CH/LU). iOS liegt noch bei Apple, deshalb
-nennt kein Entwurf das iPhone. Der Link trägt `utm_source=bluesky` – die
-Werbeseite gibt das an das Play-Abzeichen weiter, also erscheint der Kanal in der
-Play Console als eigene Quelle (`almanach/docs/MARKETING.md` §13; `bluesky` steht
-in der Allowlist in `website/index.html`).
+Gemessen am 10.12.2026 mit `_tools/werbecheck.py --nur bluesky`:
 
-**Entwurf A – nüchtern (empfohlen)**
+> **@wunderkammer-apps.de: 0 Follower, folgt 1 Konto, 2 Posts.**
 
-> Mondraute ist da: ein ruhiger Almanach für jeden Tag – Mondphase, was im Garten
-> dran ist, ein Kraut aus alten Hausbüchern, ehrlich erzählt mit Quelle. Kein Abo,
-> keine Werbung, offline. Für Android:
+Das gehört vor jeden Entwurf, weil es die Erwartung setzt: Ein Post in ein Konto ohne
+Follower wird von niemandem gesehen, der nicht zufällig die Seite aufruft. Die vier
+offenen Bluesky-Anlässe (ältester seit 52 Tagen) sind deshalb **keine verpassten
+Reichweiten** – sie sind eine leere Chronik. Zwei ehrliche Folgerungen, beide
+vertretbar:
+
+1. **Chronik führen.** Posten, damit das Konto bei einem späteren Besuch nicht wie
+   verlassen aussieht. Drei Posts in dieser Mappe reichen dafür; danach pro echtem
+   Anlass einer. Kosten: ein paar Minuten.
+2. **Kanal schließen.** `anlaesse.json` die vier Bluesky-Anlässe mit
+   `entfaellt: Kanal ohne Reichweite` versehen und Pinterest als einzigen sozialen
+   Kanal führen. Dann erinnert nichts mehr daran.
+
+Was **nicht** vertretbar ist, ist das Dritte: Anlässe sammeln und liegenlassen.
+
+**Zweiter gemessener Punkt:** Keine einzige der 13 Play-Apps hat genug Bewertungen für
+ein öffentlich sichtbares Sterne-Badge (`play_scan.py`, 10.12.2026). Ein Post kann
+diese Lücke nicht schließen; eine Bitte um Bewertung in der App oder ein echter
+Fundort der Zielgruppe schon.
+
+---
+
+## Entwurf A – Wortgenau in beiden Läden
+
+Anlass `wortgenau-start-bluesky`. **Der frischeste und beste Anlass** – und der
+einzige, bei dem die Neuigkeit noch eine ist.
+
+Gemessener Stand (`play_scan.py` 10.12.2026): Play **1.1.1** (Build 24),
+App Store **1.1.1** (Build 26), beide `READY_FOR_DISTRIBUTION`. **Achtung:** Der
+Anlasstext in `anlaesse.json` nennt noch 1.1.0 (23) bzw. (25) vom 02.12. – seither
+ist in beiden Läden eine Fassung nachgerückt. Der Entwurf nennt deshalb gar keine
+Versionsnummer, die ohnehin niemanden interessiert.
+
+> Wortgenau ist jetzt in beiden Läden: Text Wort für Wort an einem festen Fokuspunkt,
+> der rote Buchstabe markiert den Erkennungspunkt. Kein Tempoversprechen – der Regler
+> zeigt mit Farbe, wo das Verstehen kippt. Ohne Abo, ohne Werbung, offline.
+> https://wortgenau.wunderkammer-apps.de/
+
+*281 Zeichen.* Der zweite Satz ist bewusst der Werbeunüblichste: Er stammt wörtlich aus
+dem Abschnitt „EHRLICH STATT WUNDERVERSPRECHEN“ des Store-Texts und ist das einzige
+Unterscheidungsmerkmal gegenüber den Dutzenden „3× schneller lesen“-Apps. Genau das
+sollte der Post tragen.
+
+**Alternative, falls dir das zu technisch ist:**
+
+> Wortgenau ist jetzt in beiden Läden: Text Wort für Wort an einem festen Fokuspunkt,
+> der rote Buchstabe markiert den Erkennungspunkt. Statt »3× schneller« zeigt der
+> Tempo-Regler mit Farbe, wo das Verstehen kippt. Ohne Abo, offline.
+> https://wortgenau.wunderkammer-apps.de/
+
+*270 Zeichen.*
+
+---
+
+## Entwurf B – Startpost Mondraute
+
+Anlass `mondraute-start-bluesky`. Mondraute steht seit dem **2. November 2026** bei
+Google Play (`de.mondraute.app`, Android, DE/AT/CH/LU; Produktions-Track 6 (1.0) am
+10.12. bestätigt).
+
+**iOS kommt im Post nicht vor, und das bleibt so.** Die App wurde von Apple unter
+Guideline 4.3(b) abgelehnt, und am 17.11.2026 wurde entschieden, dass iOS ruht
+(APMS-Entscheidung #6, `_ios/apps.json` steht auf `ausgenommen`). Kein Entwurf darf
+ein iPhone erwähnen oder andeuten.
+
+> Mondraute ist da: ein ruhiger Almanach für jeden Tag – Mondphase, was im Garten dran
+> ist, ein Kraut aus alten Hausbüchern, ehrlich erzählt mit Quelle. Kein Abo, keine
+> Werbung, offline. Für Android:
 > https://mondraute.com/?utm_source=bluesky&utm_campaign=start
 
-*258 Zeichen.* Empfohlen, weil der erste Satz sagt, was man bekommt, und keine
-Zahl behauptet, die später nachgezählt werden müsste.
+*258 Zeichen.* Keine Zahl, keine Wirkung – `almanach/CLAUDE.md` verbietet
+Heilversprechen, und „mit Quelle“ ist die ehrliche Fassung dessen, was die App leistet.
 
-**Entwurf B – mit Bild der App und Zahlen**
+Der Link trägt `utm_source=bluesky`, und **nur bei Mondraute bringt das auch etwas**:
+Die Werbeseite reicht den Parameter an das Play-Abzeichen weiter (Allowlist in
+`almanach/website/index.html` Zeile 256, `bluesky` steht darin). Bei allen anderen Apps
+fehlt diese Weitergabe – siehe „Offener Punkt“ unten.
 
-> Jeden Morgen ein Siegel brechen, dann öffnet sich das Tagesblatt: Mond, Garten,
-> ein Kraut mit Quelle. 56 Kräuter, 882 Einträge aus alten Hausbüchern. Mondraute
-> ist seit dem 2. November bei Google Play. Einmalig, ohne Abo:
-> https://mondraute.com/?utm_source=bluesky&utm_campaign=start
+**Bild:** `almanach/website/bilder/tagesblatt.webp`. Der Anhang bleibt Handarbeit: Das
+native Dateifenster reagierte am 07.10. nicht auf die Browsersteuerung
+(`MARKETING.md` §4). Ein eigenes Querformat (1200 × 630) baue ich auf Zuruf in Canva.
 
-*282 Zeichen.* Die beiden Zahlen stehen genauso auf der Werbeseite und werden von
-`almanach/werkzeug/zahlen_pruefen.py` gegen den Bestand geprüft – **vor dem Posten
-einmal laufen lassen**, falls seither Inhalt dazugekommen ist.
-
-**Bild:** `almanach/website/bilder/tagesblatt.webp` (das Tagesblatt, schon auf der
-Werbeseite im Einsatz) – oder die sieben Pinterest-Pins in
-`almanach/website/bilder/werbemittel/pinterest/`, die sind aber 1000 × 1500 und
-damit hochkant für einen Feed. Der Bild-Anhang ist auf Bluesky der offene Punkt
-seit dem 07.10.: das native Dateifenster reagierte nicht auf die Browsersteuerung
-(`MARKETING.md` §4), deshalb hängst du das Bild selbst an. Ein eigenes Querformat
-(1200 × 630) baue ich auf Zuruf in Canva.
-
-**Alternativtext fürs Bild** (Bluesky verlangt ihn nicht, `MONETARISIERUNG.md`
-§1.6 schon): „Das Tagesblatt der App: Mondscheibe mit Phase, darunter die
-Gartenübersicht und vier Bildtafeln aus alten Kräuterbüchern.“
+**Alternativtext fürs Bild** (Bluesky verlangt ihn nicht, `MONETARISIERUNG.md` §1.6
+schon): „Das Tagesblatt der App: Mondscheibe mit Phase, darunter die Gartenübersicht
+und vier Bildtafeln aus alten Kräuterbüchern.“
 
 ---
 
-## Anlass `store-starts-nachholen-bluesky` – der Herbst in einem Post
+## Entwurf C – ein Nachtrag für alles Übrige
 
-Seit dem letzten Post (8.10.) sind sieben Store-Ereignisse vorbeigegangen, ohne
-angekündigt zu werden (Belege in `anlaesse.json`). Zwei davon sind erst am
-17.11.2026 aufgefallen, beim nachgeholten `play_scan.py` und einem öffentlichen
-iTunes-Lookup: **Zunft der Sechs steht seit dem 5.11. im App Store**, DeepWave
-seit heute. Sieben einzelne Nachposts wären die künstliche Kadenz, die §3
-ausdrücklich nicht will – **einer**, der es offen als Nachtrag benennt, ist
-ehrlicher.
+Deckt **beide** Nachtrags-Anlässe ab: `store-starts-nachholen-bluesky` (seit 52 Tagen)
+und `appstore-nachzuegler-bluesky` (seit 10 Tagen). Sie überschneiden sich fast
+vollständig; zwei Posts daraus zu machen wäre die künstliche Kadenz, die §3 nicht will.
+Wird dieser Post gesendet, sind **beide** Anlässe erledigt.
 
-**Entwurf C – ein Nachtrag, als Nachtrag kenntlich**
+Gemessener Stand am 10.12.2026 (`play_scan.py`), damit kein Satz falsch wird:
 
-> Nachgetragen, weil hier zuletzt der Herbst dazwischenkam: Zunft der Sechs und
-> Mancala Ukoo sind bei Google Play, Zunft und DeepWave inzwischen auch im App
-> Store, Malfeld und Nenne drei ebenso. Alles ohne Abo, ohne Werbung, ohne
-> Tracker. Übersicht: https://wunderkammer-apps.de
+| App | Play | App Store |
+|---|---|---|
+| Zunft der Sechs | 1.2 (seit 27.10.) | 1.2 (seit 30.11.) |
+| Kopfkarte | 0.3.0 | 0.3.0 (seit 03./04.12.) |
+| Mühlenarchiv | 0.4.1 (freigegeben 29.11.) | 0.4.1 **in Prüfung** – nicht erwähnen |
+| DeepWave | 1.5.5 | 1.5.2 |
+| Malfeld | 0.9.2 | 1.1 |
+| Mancala Ukoo | 0.5.3 | 1.0.1 |
+| Nenne drei | 1.8.1 | 1.8.2 |
 
-*276 Zeichen.* **Vor dem Posten prüfen**, ob Zunft der Sechs 1.1 auf iOS wirklich
-beworben werden soll: in dieser Version ist die Werkstatt auf iOS laut
-`PROJEKTE.md` eine Sackgasse, und 1.2 soll den Android-Stand nachziehen. Dann
-lieber nur Android nennen oder auf 1.2 warten.
+> Nachgetragen, was hier liegengeblieben ist: Zunft der Sechs und Kopfkarte gibt es
+> inzwischen auch fürs iPhone, Mühlenarchiv ist bei Google Play erschienen, dazu neue
+> Fassungen von DeepWave, Malfeld und Mancala Ukoo. Alles ohne Abo, ohne Werbung, ohne
+> Tracker. https://wunderkammer-apps.de
 
-**Oder weglassen.** Ein drei bis vier Wochen alter Store-Start ist keine Neuigkeit
-mehr; wenn dir der Nachtrag zu bemüht wirkt, ist „entfällt: zu alt, beim nächsten
-Release mitnehmen“ in `anlaesse.json` die saubere Antwort – dann erinnert der Hook
-nicht weiter. Beides ist richtig, nur das Liegenlassen ohne Entscheidung nicht.
+*288 Zeichen.*
+
+**Der Riegel vom 17.11. ist weg.** Die alte Fassung dieser Mappe warnte, Zunft der
+Sechs 1.1 auf iOS nicht zu bewerben (Werkstatt-Sackgasse). Mit **1.2 seit dem
+30.11.2026** ist die Sackgasse geschlossen und der `nicht_bewerben`-Vermerk gelöscht
+(PROJEKTE.md, Stand 05.12.). Der Entwurf darf iOS also nennen.
+
+**Was im Post nichts zu suchen hat:**
+
+- **Glasleger** – kein Produktionsrelease, nur interner und geschlossener Test
+  (`play_scan.py` 10.12.: „kein Produktionsrelease“). iOS liegt bei Apple in Prüfung.
+  Wer eine App ankündigt, die niemand laden kann, verbrennt den einzigen Besuch.
+- **Mühlenarchiv auf iOS** – liegt seit dem 07.12. in der Prüfung, nichts ist
+  freigegeben. Nur die Play-Fassung darf genannt werden.
+- **Die neunte Kerbe, Blindgitter, Haselfurt, Tischkante** – kein Produktionsrelease.
 
 ---
 
-## Was hier (noch) nicht steht
+## Pinterest
 
-- **Pin 3 (Tageskarte)** braucht keinen Entwurf – Titel, Beschreibung, Link und
-  Alternativtext stehen fertig in `almanach/docs/PINTEREST_MAPPE.md`. Dort fehlt
-  nur das Terminieren im Pin-Builder, und zwar vor dem 2. Dezember.
-- **Pinterest-Nachschub** (3–5 Pins für die Rauhnächte, Anlass
-  `pinterest-nachschub-rauhnaechte`) ist Bildarbeit in Canva nach dem Rezept aus
-  `almanach/docs/MARKETING.md` §13 – Kopie der leeren 1000 × 1500-Grundfläche,
-  echtes Website-Bild einsetzen, Titel ersetzen, als PNG exportieren. Sag Bescheid,
-  dann baue ich sie; die Werbemittel darf ich nach freigegebenem Kanalplan selbst
-  erstellen (`MONETARISIERUNG.md` §4.10), nur hochladen und terminieren nicht.
+Hier liegt die eigentliche Arbeit dieser Woche, nicht bei Bluesky. Zwei Anlässe, beide
+mit Frist, Einzelheiten in `almanach/docs/PINTEREST_MAPPE.md`:
+
+- **Pin 3 (Tageskarte)** – `pin3-tageskarte-terminieren`. Die Frist (02.12.) ist seit
+  acht Tagen verstrichen und der gewünschte Termin (08.12.) ebenfalls vorbei.
+  Pinterest-Entwürfe verfallen nach 30 Tagen, der Entwurf lag seit dem 02.11. – er ist
+  **sehr wahrscheinlich weg**. Bild und Texte liegen aber vollständig vor
+  (`rauhnaechte_tageskarte.png`), also: neu anlegen statt suchen.
+- **Pins 8–11 (Rauhnächte)** – `pinterest-nachschub-rauhnaechte`, Frist **20.12.**,
+  noch 10 Tage. Alle vier PNG liegen gebaut in
+  `almanach/website/bilder/werbemittel/pinterest/`.
+
+**Vorschlag für einen einzigen Durchgang im Pin-Builder** (alle fünf liegen im
+30-Tage-Fenster, also heute einstellbar):
+
+| Pin | Datei | Pinnwand | Termin |
+|---|---|---|---|
+| 8 Zwölf Karten | `rauhnaechte_zwoelf_karten.png` | Rauhnächte | 12.12., 12:00 |
+| 3 Tageskarte | `rauhnaechte_tageskarte.png` | Rauhnächte | 15.12., 12:00 |
+| 9 Zwischen den Jahren | `rauhnaechte_zwischen_den_jahren.png` | Rauhnächte | 19.12., 12:00 |
+| 10 Räuchern | `kraeuter_sammeln_raeuchern.png` | Kräuter sammeln | 23.12., 12:00 |
+| 11 Stein des Tages | `mondkalender_garten_stein.png` | Mondkalender & Garten | 27.12., 12:00 |
+
+Gegenüber dem Plan vom 17.11. sind die Termine um ein bis vier Tage verschoben: Pin 3
+rückt ein, die Reihe bleibt gleichmäßig, und der letzte liegt weiter in den Rauhnächten.
+Titel, Beschreibung, Link und Alternativtext stehen für alle fünf fertig in der
+Pinterest-Mappe – nichts davon muss neu geschrieben werden.
+
+---
+
+## Offener Punkt: elf Werbeseiten reichen die Quelle nicht weiter
+
+Nur `almanach/website/index.html` (und die englische Fassung) hängt `utm_source` an den
+Play-Link weiter. Bei Wortgenau, Zunft, Kopfkarte und den übrigen acht Seiten endet der
+Parameter auf der Werbeseite – ein Post für sie ist deshalb **nicht messbar**, die Play
+Console sieht nur „direkt“.
+
+Das ist eine Änderung an elf Seiten, die live stehen, also keine, die ich nebenbei
+mache. Der Mechanismus ist fertig und bewährt (Allowlist plus Weitergabe, 15 Zeilen
+JavaScript) und ließe sich übertragen. Sag Bescheid, dann baue ich es – sinnvollerweise
+**bevor** Entwurf A gepostet wird, sonst ist auch dieser Post nicht messbar.
