@@ -25,7 +25,7 @@
    "frist": "2026-12-20",
    "beleg": "almanach/docs/PINTEREST_MAPPE.md: 'Ab dem 08.11. liegt der 08.12. im Fenster ... Entwuerfe verfallen nach 30 Tagen (also um den 02.12.)' - Pinterest terminiert hoechstens 30 Tage im Voraus; am 10.12.2026 nachgerechnet: Entwurf lag seit 02.11., Verfall nach 30 Tagen (= 02.12.), Frist seit 8 Tagen verstrichen, Wunschtermin 08.12. seit 2 Tagen vorbei; Datei almanach/website/bilder/werbemittel/pinterest/rauhnaechte_tageskarte.png vorhanden (02.11.2026)",
    "entwurf": "almanach/docs/PINTEREST_MAPPE.md",
-   "erledigt": null
+   "erledigt": "2026-12-10: Im Pin-Builder hochgeladen und terminiert (Konto Wunderkammer/kontakt4152). Gegenprobe auf der Profilseite: 'Geplante Pins - 5 Pins', Countdown 1/4/8/12/16 Tage = 12./15./19./23./27.12., je 12:00. Je Pin: Titel, Beschreibung, Link mit utm_source=pinterest, Pinnwand und Alternativtext aus PINTEREST_MAPPE.md; KI-Markierung aus (gemeinfreie Vorlagen). Pin 3 (Tageskarte) neu angelegt, Termin 15.12."
   },
   {
    "id": "pinterest-nachschub-rauhnaechte",
@@ -37,7 +37,7 @@
    "frist": "2026-12-20",
    "beleg": "almanach/docs/PINTEREST_MAPPE.md, Abschnitt 'Nachschub 17.11.2026' (je Pin Titel, Beschreibung, Link, Alternativtext, Termin); almanach/docs/MARKETING.md §14; alle vier PNG am 10.12.2026 in almanach/website/bilder/werbemittel/pinterest/ bestaetigt (17.11.2026); Termine neu gelegt, weil der Plan vom 17.11. den 11.12. vorsah und Pin 3 nachzuholen ist",
    "entwurf": "almanach/docs/PINTEREST_MAPPE.md",
-   "erledigt": null
+   "erledigt": "2026-12-10: Im Pin-Builder hochgeladen und terminiert (Konto Wunderkammer/kontakt4152). Gegenprobe auf der Profilseite: 'Geplante Pins - 5 Pins', Countdown 1/4/8/12/16 Tage = 12./15./19./23./27.12., je 12:00. Je Pin: Titel, Beschreibung, Link mit utm_source=pinterest, Pinnwand und Alternativtext aus PINTEREST_MAPPE.md; KI-Markierung aus (gemeinfreie Vorlagen). Pins 8/9/10/11 auf 12./19./23./27.12."
   },
   {
    "id": "store-starts-nachholen-bluesky",
