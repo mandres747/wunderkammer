@@ -73,7 +73,7 @@
    "frist": null,
    "beleg": "PROJEKTE.md Zeile Wortgenau (beide Laeden live, per API gegengeprueft); apms.py play meldet 'live 1.1.0 (23)'; Bluesky-Feed am 03.12.2026 gelesen: letzter Post 08.10.2026; play_scan.py 10.12.2026: com.wortgenau.app LIVE 1.1.1 (production 24), App Store 1.1.1 Build 26 READY_FOR_DISTRIBUTION - seit dem 02.12. ist in beiden Laeden eine Fassung nachgerueckt",
    "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
-   "erledigt": null
+   "erledigt": "2026-12-10: Entwurf A gepostet (281 Zeichen, Verweis-Facet gesetzt) - https://bsky.app/profile/wunderkammer-apps.de/post/3n4dmjfv7cz2x ; oeffentlich gegengeprueft ueber public.api.bsky.app"
   },
   {
    "id": "appstore-nachzuegler-bluesky",
