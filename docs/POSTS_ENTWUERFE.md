@@ -1,10 +1,16 @@
 # Wunderkammer – Post-Entwürfe (Bluesky)
 
-Stand 10.12.2026 (ersetzt die Fassung vom 17.11.). **Entwürfe, nichts Gesendetes.**
-Posten bleibt beim Nutzer (`MONETARISIERUNG.md` §4.9/§11.4) – ich schlage Inhalt, Bild
-und Zeitpunkt vor, die Freigabe und das Klicken gehören dir. Jeder Entwurf gehört zu
-einem Anlass aus `anlaesse.json`; ist er gepostet, trägt die Sitzung dort `erledigt`
-nach, und der Sitzungsstart hört auf zu erinnern.
+Stand 12.12.2026 (ersetzt die Fassung vom 10.12.). **Alle drei Entwürfe sind gepostet.**
+
+**Posten gehört seit dem 10.12.2026 mir** (`MONETARISIERUNG.md` §4.10/§11.4) – bis dahin
+stand an dieser Stelle das Gegenteil, und das war schon falsch, als es hier stand: Am
+10.12. wurde Entwurf A gesendet. Der Riegel ist nicht der Klick, sondern **der
+freigegebene Entwurf**: Gepostet wird genau der Wortlaut, der hier steht, und die
+gemessene Zeichenzahl ist die Gegenprobe dafür. **Anschreiben versenden bleibt bei dir**
+(§4.9) – ein Post erreicht, wer ihn sucht, eine Mail eine benannte Person.
+
+Jeder Entwurf gehört zu einem Anlass aus `anlaesse.json`; ist er gepostet, trägt die
+Sitzung dort `erledigt` nach, und der Sitzungsstart hört auf zu erinnern.
 
 Bluesky zählt **300 Zeichen** (der Link zählt mit). Die Zeichenzahl unter jedem Entwurf
 ist gemessen, nicht geschätzt.
@@ -18,6 +24,10 @@ Ton nach `MARKETING.md` §3: ruhig, ehrlich, keine Übertreibung, keine künstli
 Gemessen am 10.12.2026 mit `_tools/werbecheck.py --nur bluesky`:
 
 > **@wunderkammer-apps.de: 0 Follower, folgt 1 Konto, 2 Posts.**
+
+Nachgemessen am 12.12.2026 (`bluesky_post.py pruefen`): **0 Follower, 5 Beiträge.** Die
+drei Posts dieser Mappe sind draußen, an der Reichweite hat das nichts geändert – was zu
+erwarten war und wofür sie auch nicht gedacht waren.
 
 Das gehört vor jeden Entwurf, weil es die Erwartung setzt: Ein Post in ein Konto ohne
 Follower wird von niemandem gesehen, der nicht zufällig die Seite aufruft. Die vier
@@ -34,6 +44,10 @@ vertretbar:
 
 Was **nicht** vertretbar ist, ist das Dritte: Anlässe sammeln und liegenlassen.
 
+**Gewählt wurde 1, und es ist erledigt** (12.12.2026): A am 10.12., B und C am 12.12.
+Damit sind **null** Bluesky-Anlässe offen – vorher vier, der älteste seit 54 Tagen. Die
+Chronik ist geführt; ab hier gilt »pro echtem Anlass einer«, nicht mehr.
+
 **Zweiter gemessener Punkt:** Keine einzige der 13 Play-Apps hat genug Bewertungen für
 ein öffentlich sichtbares Sterne-Badge (`play_scan.py`, 10.12.2026). Ein Post kann
 diese Lücke nicht schließen; eine Bitte um Bewertung in der App oder ein echter
@@ -42,6 +56,10 @@ Fundort der Zielgruppe schon.
 ---
 
 ## Entwurf A – Wortgenau in beiden Läden
+
+> **GEPOSTET am 10.12.2026**, 281 Zeichen, Verweis-Facet gesetzt, ohne Bild.
+> https://bsky.app/profile/wunderkammer-apps.de/post/3n4dmjfv7cz2x
+> Öffentlich gegengeprüft über `public.api.bsky.app`.
 
 Anlass `wortgenau-start-bluesky`. **Der frischeste und beste Anlass** – und der
 einzige, bei dem die Neuigkeit noch eine ist.
@@ -75,6 +93,11 @@ sollte der Post tragen.
 
 ## Entwurf B – Startpost Mondraute
 
+> **GEPOSTET am 12.12.2026**, 258 Zeichen, Verweis-Facet gesetzt, mit Bild
+> `tagesblatt.webp` (51 914 Byte) und Alternativtext.
+> https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwbevxq24
+> Öffentlich gegengeprüft über `public.api.bsky.app`.
+
 Anlass `mondraute-start-bluesky`. Mondraute steht seit dem **2. November 2026** bei
 Google Play (`de.mondraute.app`, Android, DE/AT/CH/LU; Produktions-Track 6 (1.0) am
 10.12. bestätigt).
@@ -97,9 +120,12 @@ Die Werbeseite reicht den Parameter an das Play-Abzeichen weiter (Allowlist in
 `almanach/website/index.html` Zeile 256, `bluesky` steht darin). Bei allen anderen Apps
 fehlt diese Weitergabe – siehe „Offener Punkt“ unten.
 
-**Bild:** `almanach/website/bilder/tagesblatt.webp`. Der Anhang bleibt Handarbeit: Das
-native Dateifenster reagierte am 07.10. nicht auf die Browsersteuerung
-(`MARKETING.md` §4). Ein eigenes Querformat (1200 × 630) baue ich auf Zuruf in Canva.
+**Bild:** `almanach/website/bilder/tagesblatt.webp`. **Berichtigt am 12.12.2026:** Der
+Anhang ist *keine* Handarbeit. Was am 07.10. nicht ging, war das native Dateifenster der
+**Browsersteuerung** (`MARKETING.md` §4) – `bluesky_post.py` hängt das Bild dagegen über
+die API an (`--bild`/`--alt`), samt Alternativtext, und genau so ging dieser Post heraus.
+Die Einschränkung galt dem Werkzeug, nicht der Aufgabe. Ein eigenes Querformat
+(1200 × 630) baue ich auf Zuruf in Canva.
 
 **Alternativtext fürs Bild** (Bluesky verlangt ihn nicht, `MONETARISIERUNG.md` §1.6
 schon): „Das Tagesblatt der App: Mondscheibe mit Phase, darunter die Gartenübersicht
@@ -108,6 +134,11 @@ und vier Bildtafeln aus alten Kräuterbüchern.“
 ---
 
 ## Entwurf C – ein Nachtrag für alles Übrige
+
+> **GEPOSTET am 12.12.2026**, 288 Zeichen, Verweis-Facet gesetzt, ohne Bild.
+> https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwfudsq24
+> Öffentlich gegengeprüft über `public.api.bsky.app`. Damit sind beide
+> Nachtrags-Anlässe erledigt, wie unten angekündigt.
 
 Deckt **beide** Nachtrags-Anlässe ab: `store-starts-nachholen-bluesky` (seit 52 Tagen)
 und `appstore-nachzuegler-bluesky` (seit 10 Tagen). Sie überschneiden sich fast
