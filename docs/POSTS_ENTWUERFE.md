@@ -180,6 +180,41 @@ Sechs 1.1 auf iOS nicht zu bewerben (Werkstatt-Sackgasse). Mit **1.2 seit dem
 
 ---
 
+## Entwurf D – DeepWave 1.7.0, die Flüsterspur
+
+> **NOCH NICHT GEPOSTET.** Erst senden, wenn 1.7.0 in Play freigegeben **und** die
+> Store-Seite erreichbar ist – ein Post, der auf eine Version zeigt, die der Laden noch
+> prüft, schickt Leute ins Leere (Fund vom 26.10.: Mühlenarchiv galt der API als live,
+> die Store-Seite gab 404).
+
+Anlass `deepwave-170-fluesterspur`. Die Flüsterspur ist die erste sichtbare Neuerung
+seit 1.5.5 – und der einzige der vier Bausteine der 1.7.0, der beworben werden darf:
+Die Einschlaferkennung ist nach Entscheidung #48 ausdrücklich **nicht** zu bewerben,
+und über die Atemkopplung sagt niemand etwas, solange die blinde Messung nicht
+stattgefunden hat.
+
+> DeepWave hat eine Flüsterspur bekommen: eigene Sätze, leise in den Klang gemischt. Hörbar, nicht unterschwellig – wer sie nicht hört, hat nichts davon. Gesprochen von der Stimme deines Geräts, und nur von einer, die ohne Netz auskommt.
+> https://deepwave.wunderkammer-apps.de/
+
+*274 Zeichen* (gemessen, Bluesky zählt 300; der Link zählt mit).
+
+Der Satz, auf den es ankommt, ist **„hörbar, nicht unterschwellig“**. Das ganze Genre der
+Affirmations-Apps verkauft das Gegenteil – unhörbare Botschaften, die angeblich im
+Schlaf wirken. DeepWave kann das nicht und will es nicht, und das ist hier das einzige
+echte Unterscheidungsmerkmal. Es passt zum Ton des Store-Texts, der schon heute keine
+Wirkung verspricht.
+
+**Alternative, mit dem Datenschutz-Argument statt des Genre-Arguments:**
+
+> Neu in DeepWave: die Flüsterspur. Eigene Sätze, leise in den Klangteppich gemischt – hörbar, nicht unterschwellig. Gesprochen wird mit der Stimme deines Geräts, und nur mit einer, die ohne Netz auskommt: Dein Satz verlässt das Handy nicht.
+> https://deepwave.wunderkammer-apps.de/
+
+*278 Zeichen.* „Dein Satz verlässt das Handy nicht“ ist am Code belegt
+(`AndroidSprachsynthese.kt:87` schließt jede Stimme aus, die Netz braucht – Befund
+#981); ohne diesen Beleg dürfte der Satz nicht dastehen.
+
+---
+
 ## Pinterest
 
 Hier liegt die eigentliche Arbeit dieser Woche, nicht bei Bluesky. Zwei Anlässe, beide
