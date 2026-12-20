@@ -182,10 +182,15 @@ Sechs 1.1 auf iOS nicht zu bewerben (Werkstatt-Sackgasse). Mit **1.2 seit dem
 
 ## Entwurf D – DeepWave 1.7.0, die Flüsterspur
 
-> **NOCH NICHT GEPOSTET.** Erst senden, wenn 1.7.0 in Play freigegeben **und** die
-> Store-Seite erreichbar ist – ein Post, der auf eine Version zeigt, die der Laden noch
-> prüft, schickt Leute ins Leere (Fund vom 26.10.: Mühlenarchiv galt der API als live,
-> die Store-Seite gab 404).
+> **GEPOSTET am 21.12.2026**, 274 Zeichen, Verweis-Facet gesetzt, ohne Bild.
+> https://bsky.app/profile/wunderkammer-apps.de/post/3n5553uekav2n
+> Öffentlich gegengeprüft über `bluesky_post.py letzte`.
+>
+> Die Bedingung hat getragen: Am Abend des 20.12. stand die Produktion in Play schon auf
+> 21 (1.7.0), die **öffentliche Store-Seite aber noch auf 1.5.5**. Hätte der Post an der
+> API gehangen statt an der Seite, hätte er einen halben Tag lang auf eine Fassung
+> gezeigt, die niemand bekam (derselbe Fund wie Mühlenarchiv am 26.10.). Gesendet wurde
+> erst, als `curl` auf der Seite »Flüsterspur« viermal fand.
 
 Anlass `deepwave-170-fluesterspur`. Die Flüsterspur ist die erste sichtbare Neuerung
 seit 1.5.5 – und der einzige der vier Bausteine der 1.7.0, der beworben werden darf:
