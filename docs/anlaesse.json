@@ -1,103 +1,115 @@
 {
- "stand": "2026-12-21",
- "zweck": "Anlass-Register der Marketing-Beobachtung. Grundlage ist MARKETING.md §3 (Bespielen nach echten Anlaessen, keine kuenstliche Kadenz) und MONETARISIERUNG.md §11.4. Gelesen von _tools/werbecheck.py (Teil F und --hook): offene Anlaesse erscheinen beim Sitzungsstart, bis sie erledigt oder begruendet abgewaehlt sind. Das Register ERINNERT - es postet nichts. Posten und Pinnen bleibt beim Nutzer (§4.9).",
- "hinweis": "Felder je Anlass: id (kurz, eindeutig) | app | kanal (bluesky | pinterest | beides) | art (start = App-Start/Store-Freigabe, version = neue Version mit sichtbarer Aenderung, saison = Saisonfenster mit 4-6 Wochen Vorlauf, frist = etwas verfaellt) | was (eine Zeile, was zu tun ist) | faellig (ab diesem Tag gilt der Anlass als offen, ISO) | frist (Tag, an dem es zu spaet ist, oder null) | beleg (Fundstelle - ohne Fundstelle kein Anlass, APP_REGELN/BEFUNDE) | entwurf (Datei mit dem fertigen Entwurf, oder null) | erledigt (null, oder 'JJJJ-MM-TT: was passiert ist', oder 'entfaellt: Grund'). Neue Anlaesse traegt die Sitzung ein, die das Ereignis bemerkt - ein Anlass ohne Eintrag ist ein Anlass, der vergessen wird.",
- "anlaesse": [
-  {
-   "id": "mondraute-start-bluesky",
-   "app": "Mondraute - Almanach",
-   "kanal": "bluesky",
-   "art": "start",
-   "was": "Startpost: Mondraute steht seit dem 02.11. bei Google Play - bisher keine Ankuendigung auf Bluesky",
-   "faellig": "2026-11-02",
-   "frist": null,
-   "beleg": "almanach/docs/MARKETING.md §13 (Play-Seite am 02.11. oeffentlich mit 200 gegengeprueft); Bluesky-Feed oeffentlich am 17.11. gelesen: letzter Post 08.10.2026",
-   "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
-   "erledigt": "2026-12-12: Entwurf B gepostet (258 Zeichen, Verweis-Facet gesetzt, Bild tagesblatt.webp mit Alternativtext) - https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwbevxq24 ; oeffentlich gegengeprueft ueber public.api.bsky.app"
-  },
-  {
-   "id": "pin3-tageskarte-terminieren",
-   "app": "Mondraute - Almanach",
-   "kanal": "pinterest",
-   "art": "saison",
-   "was": "Pin 3 (Tageskarte) NEU anlegen - der Pin-Builder-Entwurf vom 02.11. ist nach 30 Tagen verfallen und der Wunschtermin 08.12. ist vorbei. Bild rauhnaechte_tageskarte.png und alle Texte liegen fertig; zusammen mit den Pins 8-11 in einem Durchgang hochladen, Vorschlag 15.12.",
-   "faellig": "2026-11-08",
-   "frist": "2026-12-20",
-   "beleg": "almanach/docs/PINTEREST_MAPPE.md: 'Ab dem 08.11. liegt der 08.12. im Fenster ... Entwuerfe verfallen nach 30 Tagen (also um den 02.12.)' - Pinterest terminiert hoechstens 30 Tage im Voraus; am 10.12.2026 nachgerechnet: Entwurf lag seit 02.11., Verfall nach 30 Tagen (= 02.12.), Frist seit 8 Tagen verstrichen, Wunschtermin 08.12. seit 2 Tagen vorbei; Datei almanach/website/bilder/werbemittel/pinterest/rauhnaechte_tageskarte.png vorhanden (02.11.2026)",
-   "entwurf": "almanach/docs/PINTEREST_MAPPE.md",
-   "erledigt": "2026-12-10: Im Pin-Builder hochgeladen und terminiert (Konto Wunderkammer/kontakt4152). Gegenprobe auf der Profilseite: 'Geplante Pins - 5 Pins', Countdown 1/4/8/12/16 Tage = 12./15./19./23./27.12., je 12:00. Je Pin: Titel, Beschreibung, Link mit utm_source=pinterest, Pinnwand und Alternativtext aus PINTEREST_MAPPE.md; KI-Markierung aus (gemeinfreie Vorlagen). Pin 3 (Tageskarte) neu angelegt, Termin 15.12."
-  },
-  {
-   "id": "pinterest-nachschub-rauhnaechte",
-   "app": "Mondraute - Almanach",
-   "kanal": "pinterest",
-   "art": "saison",
-   "was": "Vier neue Pins liegen fertig (8-11, gebaut 17.11.) - im Pin-Builder hochladen und terminieren; neuer Vorschlag 12./19./23./27.12. (Pin 3 rueckt am 15.12. dazwischen, alle fuenf in einem Durchgang)",
-   "faellig": "2026-11-17",
-   "frist": "2026-12-20",
-   "beleg": "almanach/docs/PINTEREST_MAPPE.md, Abschnitt 'Nachschub 17.11.2026' (je Pin Titel, Beschreibung, Link, Alternativtext, Termin); almanach/docs/MARKETING.md §14; alle vier PNG am 10.12.2026 in almanach/website/bilder/werbemittel/pinterest/ bestaetigt (17.11.2026); Termine neu gelegt, weil der Plan vom 17.11. den 11.12. vorsah und Pin 3 nachzuholen ist",
-   "entwurf": "almanach/docs/PINTEREST_MAPPE.md",
-   "erledigt": "2026-12-10: Im Pin-Builder hochgeladen und terminiert (Konto Wunderkammer/kontakt4152). Gegenprobe auf der Profilseite: 'Geplante Pins - 5 Pins', Countdown 1/4/8/12/16 Tage = 12./15./19./23./27.12., je 12:00. Je Pin: Titel, Beschreibung, Link mit utm_source=pinterest, Pinnwand und Alternativtext aus PINTEREST_MAPPE.md; KI-Markierung aus (gemeinfreie Vorlagen). Pins 8/9/10/11 auf 12./19./23./27.12."
-  },
-  {
-   "id": "store-starts-nachholen-bluesky",
-   "app": "mehrere",
-   "kanal": "bluesky",
-   "art": "start",
-   "was": "Store-Ereignisse seit dem letzten Post (08.10.) ohne Ankuendigung: Zunft der Sechs Android 1.2 live (27.10.) und iOS 1.1 live (05.11.), Mancala Ukoo 0.5.3 live (27.10.), DeepWave Android 1.5.2 (26.10.) und iOS 1.5.2 live (17.11.), Malfeld und Nenne drei auf iOS verfuegbar (19.10.) Dazu Muehlenarchiv: Google hat 0.4.0 am 29.11.2026 freigegeben, oeffentlich steht seit demselben Tag 0.4.1 (7) - die Startseite der Wunderkammer fuehrte es bis zum 06.12. unter 'erscheint bald'. HINWEIS 10.12.2026: gemeinsam mit appstore-nachzuegler-bluesky durch Entwurf C abgedeckt (ein Nachtrag statt sieben Posts, MARKETING.md Paragraf 3).",
-   "faellig": "2026-10-19",
-   "frist": null,
-   "beleg": "PROJEKTE.md (Zeilen Zunft der Sechs, Mancala Ukoo, DeepWave, Malfeld, Nenne drei); iTunes-Lookup am 17.11.2026 oeffentlich: de.zunftdersechs.app 1.1 seit 05.11., de.binauralbeats.app 1.5.2 seit 17.11., beide in DE und US gelistet; Play-Seite de.muehlenarchiv.app am 06.12.2026 oeffentlich HTTP 200 (Fassung 0.4.1, Entwickler Wunderkammer, Daten 22.10. und 29.11.2026), drei falsch geratene Paketnamen zum Vergleich 404; PROJEKTE.md Zeile Muehlenarchiv ('0.4.1 (7) ist seit dem 29.11. in der Produktion')",
-   "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
-   "erledigt": "2026-12-12: Entwurf C gepostet (288 Zeichen, Verweis-Facet gesetzt) - deckt diesen Anlass und appstore-nachzuegler-bluesky gemeinsam ab, wie in POSTS_ENTWUERFE.md vermerkt - https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwfudsq24 ; oeffentlich gegengeprueft ueber public.api.bsky.app"
-  },
-  {
-   "id": "pinterest-nachschub-aussaat",
-   "app": "Mondraute - Almanach",
-   "kanal": "pinterest",
-   "art": "saison",
-   "was": "Saisonfenster Aussaat (Februar-April): 3-5 Pins mit 4-6 Wochen Vorlauf bauen und terminieren",
-   "faellig": "2027-01-05",
-   "frist": "2027-02-01",
-   "beleg": "almanach/docs/MARKETING.md §10 ('naechstes Fenster: Rauhnaechte 21.12.-1.1., danach Aussaat Februar-April'); MONETARISIERUNG.md §4.6 (Vorlauf 4-6 Wochen)",
-   "entwurf": null,
-   "erledigt": null
-  },
-  {
-   "id": "wortgenau-start-bluesky",
-   "app": "Wortgenau",
-   "kanal": "bluesky",
-   "art": "start",
-   "was": "Startpost: Wortgenau steht seit dem 02.12.2026 in BEIDEN Laeden - Stand 10.12.: Play 1.1.1 (24), App Store 1.1.1 (26), beide READY_FOR_DISTRIBUTION, 174 Laender. Bisher keine Zeile dazu.",
-   "faellig": "2026-12-02",
-   "frist": null,
-   "beleg": "PROJEKTE.md Zeile Wortgenau (beide Laeden live, per API gegengeprueft); apms.py play meldet 'live 1.1.0 (23)'; Bluesky-Feed am 03.12.2026 gelesen: letzter Post 08.10.2026; play_scan.py 10.12.2026: com.wortgenau.app LIVE 1.1.1 (production 24), App Store 1.1.1 Build 26 READY_FOR_DISTRIBUTION - seit dem 02.12. ist in beiden Laeden eine Fassung nachgerueckt",
-   "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
-   "erledigt": "2026-12-10: Entwurf A gepostet (281 Zeichen, Verweis-Facet gesetzt) - https://bsky.app/profile/wunderkammer-apps.de/post/3n4dmjfv7cz2x ; oeffentlich gegengeprueft ueber public.api.bsky.app"
-  },
-  {
-   "id": "appstore-nachzuegler-bluesky",
-   "app": "mehrere",
-   "kanal": "bluesky",
-   "art": "start",
-   "was": "Zwei App-Store-Starts ohne eine Zeile: Zunft der Sechs 1.2 seit dem 30.11.2026 (damit faellt der nicht_bewerben-Riegel, der die iOS-Fassung seit dem 05.11. aus der Werbung hielt) und Kopfkarte 0.3.0 seit dem 03.12.2026. Beide Werbeseiten tragen seit dem 05.12. das Abzeichen. HINWEIS 10.12.2026: Entwurf C in POSTS_ENTWUERFE.md deckt diesen Anlass und store-starts-nachholen-bluesky gemeinsam ab - wird er gepostet, sind beide erledigt.",
-   "faellig": "2026-11-30",
-   "frist": null,
-   "beleg": "iTunes-Lookup am 05.12.2026 oeffentlich: 6820245472 = Zunft der Sechs 1.2 (30.11.), 6821131720 = Kopfkarte 0.3.0 (03.12.); _ios/apps.json beide ios_stand live; wunderkammer/seiten/{zunft,kopfkarte}/_LEKTORAT.md Durchgang 05.12.2026",
-   "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
-   "erledigt": "2026-12-12: Entwurf C gepostet (288 Zeichen, Verweis-Facet gesetzt) - deckt diesen Anlass und store-starts-nachholen-bluesky gemeinsam ab, wie in POSTS_ENTWUERFE.md vermerkt - https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwfudsq24 ; oeffentlich gegengeprueft ueber public.api.bsky.app"
-  },
-  {
-   "id": "deepwave-170-fluesterspur",
-   "app": "DeepWave",
-   "kanal": "bluesky",
-   "art": "version",
-   "was": "DeepWave 1.7.0: die Flüsterspur ist die erste sichtbare Neuerung seit 1.5.5 – Post, sobald die Version in Play freigegeben ist",
-   "faellig": "2026-12-20",
-   "frist": null,
-   "beleg": "BinauralBeatsApp/playstore/release-notes/19/de-DE.txt; docs/LEKTORAT.md Eintrag 20.12.2026",
-   "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md, Entwurf D",
-   "erledigt": "2026-12-21: gepostet, 274 Zeichen, Verweis-Facet gesetzt - https://bsky.app/profile/wunderkammer-apps.de/post/3n5553uekav2n . Werbeseite am selben Tag ausgeliefert (de und en, je 200, Text je 2x live). Beides erst, nachdem die Play-Seite 1.7.0 trug - gemessen, nicht angenommen."
-  }
- ]
+  "stand": "2026-12-21",
+  "zweck": "Anlass-Register der Marketing-Beobachtung. Grundlage ist MARKETING.md §3 (Bespielen nach echten Anlaessen, keine kuenstliche Kadenz) und MONETARISIERUNG.md §11.4. Gelesen von _tools/werbecheck.py (Teil F und --hook): offene Anlaesse erscheinen beim Sitzungsstart, bis sie erledigt oder begruendet abgewaehlt sind. Das Register ERINNERT - es postet nichts. Posten und Pinnen bleibt beim Nutzer (§4.9).",
+  "hinweis": "Felder je Anlass: id (kurz, eindeutig) | app | kanal (bluesky | pinterest | beides) | art (start = App-Start/Store-Freigabe, version = neue Version mit sichtbarer Aenderung, saison = Saisonfenster mit 4-6 Wochen Vorlauf, frist = etwas verfaellt) | was (eine Zeile, was zu tun ist) | faellig (ab diesem Tag gilt der Anlass als offen, ISO) | frist (Tag, an dem es zu spaet ist, oder null) | beleg (Fundstelle - ohne Fundstelle kein Anlass, APP_REGELN/BEFUNDE) | entwurf (Datei mit dem fertigen Entwurf, oder null) | erledigt (null, oder 'JJJJ-MM-TT: was passiert ist', oder 'entfaellt: Grund'). Neue Anlaesse traegt die Sitzung ein, die das Ereignis bemerkt - ein Anlass ohne Eintrag ist ein Anlass, der vergessen wird.",
+  "anlaesse": [
+    {
+      "id": "mondraute-start-bluesky",
+      "app": "Mondraute - Almanach",
+      "kanal": "bluesky",
+      "art": "start",
+      "was": "Startpost: Mondraute steht seit dem 02.11. bei Google Play - bisher keine Ankuendigung auf Bluesky",
+      "faellig": "2026-11-02",
+      "frist": null,
+      "beleg": "almanach/docs/MARKETING.md §13 (Play-Seite am 02.11. oeffentlich mit 200 gegengeprueft); Bluesky-Feed oeffentlich am 17.11. gelesen: letzter Post 08.10.2026",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
+      "erledigt": "2026-12-12: Entwurf B gepostet (258 Zeichen, Verweis-Facet gesetzt, Bild tagesblatt.webp mit Alternativtext) - https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwbevxq24 ; oeffentlich gegengeprueft ueber public.api.bsky.app"
+    },
+    {
+      "id": "pin3-tageskarte-terminieren",
+      "app": "Mondraute - Almanach",
+      "kanal": "pinterest",
+      "art": "saison",
+      "was": "Pin 3 (Tageskarte) NEU anlegen - der Pin-Builder-Entwurf vom 02.11. ist nach 30 Tagen verfallen und der Wunschtermin 08.12. ist vorbei. Bild rauhnaechte_tageskarte.png und alle Texte liegen fertig; zusammen mit den Pins 8-11 in einem Durchgang hochladen, Vorschlag 15.12.",
+      "faellig": "2026-11-08",
+      "frist": "2026-12-20",
+      "beleg": "almanach/docs/PINTEREST_MAPPE.md: 'Ab dem 08.11. liegt der 08.12. im Fenster ... Entwuerfe verfallen nach 30 Tagen (also um den 02.12.)' - Pinterest terminiert hoechstens 30 Tage im Voraus; am 10.12.2026 nachgerechnet: Entwurf lag seit 02.11., Verfall nach 30 Tagen (= 02.12.), Frist seit 8 Tagen verstrichen, Wunschtermin 08.12. seit 2 Tagen vorbei; Datei almanach/website/bilder/werbemittel/pinterest/rauhnaechte_tageskarte.png vorhanden (02.11.2026)",
+      "entwurf": "almanach/docs/PINTEREST_MAPPE.md",
+      "erledigt": "2026-12-10: Im Pin-Builder hochgeladen und terminiert (Konto Wunderkammer/kontakt4152). Gegenprobe auf der Profilseite: 'Geplante Pins - 5 Pins', Countdown 1/4/8/12/16 Tage = 12./15./19./23./27.12., je 12:00. Je Pin: Titel, Beschreibung, Link mit utm_source=pinterest, Pinnwand und Alternativtext aus PINTEREST_MAPPE.md; KI-Markierung aus (gemeinfreie Vorlagen). Pin 3 (Tageskarte) neu angelegt, Termin 15.12."
+    },
+    {
+      "id": "pinterest-nachschub-rauhnaechte",
+      "app": "Mondraute - Almanach",
+      "kanal": "pinterest",
+      "art": "saison",
+      "was": "Vier neue Pins liegen fertig (8-11, gebaut 17.11.) - im Pin-Builder hochladen und terminieren; neuer Vorschlag 12./19./23./27.12. (Pin 3 rueckt am 15.12. dazwischen, alle fuenf in einem Durchgang)",
+      "faellig": "2026-11-17",
+      "frist": "2026-12-20",
+      "beleg": "almanach/docs/PINTEREST_MAPPE.md, Abschnitt 'Nachschub 17.11.2026' (je Pin Titel, Beschreibung, Link, Alternativtext, Termin); almanach/docs/MARKETING.md §14; alle vier PNG am 10.12.2026 in almanach/website/bilder/werbemittel/pinterest/ bestaetigt (17.11.2026); Termine neu gelegt, weil der Plan vom 17.11. den 11.12. vorsah und Pin 3 nachzuholen ist",
+      "entwurf": "almanach/docs/PINTEREST_MAPPE.md",
+      "erledigt": "2026-12-10: Im Pin-Builder hochgeladen und terminiert (Konto Wunderkammer/kontakt4152). Gegenprobe auf der Profilseite: 'Geplante Pins - 5 Pins', Countdown 1/4/8/12/16 Tage = 12./15./19./23./27.12., je 12:00. Je Pin: Titel, Beschreibung, Link mit utm_source=pinterest, Pinnwand und Alternativtext aus PINTEREST_MAPPE.md; KI-Markierung aus (gemeinfreie Vorlagen). Pins 8/9/10/11 auf 12./19./23./27.12."
+    },
+    {
+      "id": "store-starts-nachholen-bluesky",
+      "app": "mehrere",
+      "kanal": "bluesky",
+      "art": "start",
+      "was": "Store-Ereignisse seit dem letzten Post (08.10.) ohne Ankuendigung: Zunft der Sechs Android 1.2 live (27.10.) und iOS 1.1 live (05.11.), Mancala Ukoo 0.5.3 live (27.10.), DeepWave Android 1.5.2 (26.10.) und iOS 1.5.2 live (17.11.), Malfeld und Nenne drei auf iOS verfuegbar (19.10.) Dazu Muehlenarchiv: Google hat 0.4.0 am 29.11.2026 freigegeben, oeffentlich steht seit demselben Tag 0.4.1 (7) - die Startseite der Wunderkammer fuehrte es bis zum 06.12. unter 'erscheint bald'. HINWEIS 10.12.2026: gemeinsam mit appstore-nachzuegler-bluesky durch Entwurf C abgedeckt (ein Nachtrag statt sieben Posts, MARKETING.md Paragraf 3).",
+      "faellig": "2026-10-19",
+      "frist": null,
+      "beleg": "PROJEKTE.md (Zeilen Zunft der Sechs, Mancala Ukoo, DeepWave, Malfeld, Nenne drei); iTunes-Lookup am 17.11.2026 oeffentlich: de.zunftdersechs.app 1.1 seit 05.11., de.binauralbeats.app 1.5.2 seit 17.11., beide in DE und US gelistet; Play-Seite de.muehlenarchiv.app am 06.12.2026 oeffentlich HTTP 200 (Fassung 0.4.1, Entwickler Wunderkammer, Daten 22.10. und 29.11.2026), drei falsch geratene Paketnamen zum Vergleich 404; PROJEKTE.md Zeile Muehlenarchiv ('0.4.1 (7) ist seit dem 29.11. in der Produktion')",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
+      "erledigt": "2026-12-12: Entwurf C gepostet (288 Zeichen, Verweis-Facet gesetzt) - deckt diesen Anlass und appstore-nachzuegler-bluesky gemeinsam ab, wie in POSTS_ENTWUERFE.md vermerkt - https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwfudsq24 ; oeffentlich gegengeprueft ueber public.api.bsky.app"
+    },
+    {
+      "id": "pinterest-nachschub-aussaat",
+      "app": "Mondraute - Almanach",
+      "kanal": "pinterest",
+      "art": "saison",
+      "was": "Saisonfenster Aussaat (Februar-April): 3-5 Pins mit 4-6 Wochen Vorlauf bauen und terminieren",
+      "faellig": "2027-01-05",
+      "frist": "2027-02-01",
+      "beleg": "almanach/docs/MARKETING.md §10 ('naechstes Fenster: Rauhnaechte 21.12.-1.1., danach Aussaat Februar-April'); MONETARISIERUNG.md §4.6 (Vorlauf 4-6 Wochen)",
+      "entwurf": null,
+      "erledigt": null
+    },
+    {
+      "id": "wortgenau-start-bluesky",
+      "app": "Wortgenau",
+      "kanal": "bluesky",
+      "art": "start",
+      "was": "Startpost: Wortgenau steht seit dem 02.12.2026 in BEIDEN Laeden - Stand 10.12.: Play 1.1.1 (24), App Store 1.1.1 (26), beide READY_FOR_DISTRIBUTION, 174 Laender. Bisher keine Zeile dazu.",
+      "faellig": "2026-12-02",
+      "frist": null,
+      "beleg": "PROJEKTE.md Zeile Wortgenau (beide Laeden live, per API gegengeprueft); apms.py play meldet 'live 1.1.0 (23)'; Bluesky-Feed am 03.12.2026 gelesen: letzter Post 08.10.2026; play_scan.py 10.12.2026: com.wortgenau.app LIVE 1.1.1 (production 24), App Store 1.1.1 Build 26 READY_FOR_DISTRIBUTION - seit dem 02.12. ist in beiden Laeden eine Fassung nachgerueckt",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
+      "erledigt": "2026-12-10: Entwurf A gepostet (281 Zeichen, Verweis-Facet gesetzt) - https://bsky.app/profile/wunderkammer-apps.de/post/3n4dmjfv7cz2x ; oeffentlich gegengeprueft ueber public.api.bsky.app"
+    },
+    {
+      "id": "appstore-nachzuegler-bluesky",
+      "app": "mehrere",
+      "kanal": "bluesky",
+      "art": "start",
+      "was": "Zwei App-Store-Starts ohne eine Zeile: Zunft der Sechs 1.2 seit dem 30.11.2026 (damit faellt der nicht_bewerben-Riegel, der die iOS-Fassung seit dem 05.11. aus der Werbung hielt) und Kopfkarte 0.3.0 seit dem 03.12.2026. Beide Werbeseiten tragen seit dem 05.12. das Abzeichen. HINWEIS 10.12.2026: Entwurf C in POSTS_ENTWUERFE.md deckt diesen Anlass und store-starts-nachholen-bluesky gemeinsam ab - wird er gepostet, sind beide erledigt.",
+      "faellig": "2026-11-30",
+      "frist": null,
+      "beleg": "iTunes-Lookup am 05.12.2026 oeffentlich: 6820245472 = Zunft der Sechs 1.2 (30.11.), 6821131720 = Kopfkarte 0.3.0 (03.12.); _ios/apps.json beide ios_stand live; wunderkammer/seiten/{zunft,kopfkarte}/_LEKTORAT.md Durchgang 05.12.2026",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
+      "erledigt": "2026-12-12: Entwurf C gepostet (288 Zeichen, Verweis-Facet gesetzt) - deckt diesen Anlass und store-starts-nachholen-bluesky gemeinsam ab, wie in POSTS_ENTWUERFE.md vermerkt - https://bsky.app/profile/wunderkammer-apps.de/post/3n4igwfudsq24 ; oeffentlich gegengeprueft ueber public.api.bsky.app"
+    },
+    {
+      "id": "deepwave-170-fluesterspur",
+      "app": "DeepWave",
+      "kanal": "bluesky",
+      "art": "version",
+      "was": "DeepWave 1.7.0: die Flüsterspur ist die erste sichtbare Neuerung seit 1.5.5 – Post, sobald die Version in Play freigegeben ist",
+      "faellig": "2026-12-20",
+      "frist": null,
+      "beleg": "BinauralBeatsApp/playstore/release-notes/19/de-DE.txt; docs/LEKTORAT.md Eintrag 20.12.2026",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md, Entwurf D",
+      "erledigt": "2026-12-21: gepostet, 274 Zeichen, Verweis-Facet gesetzt - https://bsky.app/profile/wunderkammer-apps.de/post/3n5553uekav2n . Werbeseite am selben Tag ausgeliefert (de und en, je 200, Text je 2x live). Beides erst, nachdem die Play-Seite 1.7.0 trug - gemessen, nicht angenommen."
+    },
+    {
+      "id": "deepwave-ios-172",
+      "app": "DeepWave",
+      "kanal": "bluesky",
+      "art": "version",
+      "was": "DeepWave fuer iPhone springt von 1.5.2 auf 1.7.2 - Fluesterspur, Kurse, Klangschalen und VoiceOver erreichen iOS-Nutzer zum ersten Mal. Post erst, wenn Apple freigegeben hat UND die Store-Seite die neue Fassung zeigt.",
+      "faellig": null,
+      "frist": null,
+      "beleg": "appstore.py status: Version 1.5.2 READY_FOR_DISTRIBUTION bei Builds bis 22; 1.7.2 WAITING_FOR_REVIEW seit 21.12.2026. BinauralBeatsApp/store/appstore/de-DE/release_notes.txt",
+      "entwurf": null,
+      "erledigt": null
+    }
+  ]
 }
