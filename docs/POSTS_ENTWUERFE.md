@@ -1,7 +1,7 @@
 # Wunderkammer – Post-Entwürfe (Bluesky)
 
-Stand 23.12.2026. Die drei Entwürfe vom 12.12. sind gepostet; **neu und noch nicht
-gepostet: Glasleger (Entwürfe A und B, ganz unten).**
+Stand 23.12.2026, abends. **Alle Entwürfe dieser Mappe sind gepostet** – zuletzt
+Glasleger, Entwurf A, am Abend des 23.12.
 
 **Posten gehört seit dem 10.12.2026 mir** (`MONETARISIERUNG.md` §4.10/§11.4) – bis dahin
 stand an dieser Stelle das Gegenteil, und das war schon falsch, als es hier stand: Am
@@ -275,7 +275,13 @@ erteilt um 17:42 Uhr. Die Werbeseite ist seit heute sichtbar (kein `noindex` meh
 
 **Zwei Entwürfe, und welcher gilt, entscheidet der Laden, nicht der Kalender.**
 
-### Entwurf A – wenn die Play-Fassung live ist (der Normalfall)
+### Entwurf A – wenn die Play-Fassung live ist (der Normalfall) · **gepostet 23.12.2026**
+
+> Draußen: <https://bsky.app/profile/wunderkammer-apps.de/post/3n5edmggher2e> – 286 von
+> 300 Zeichen, ein anklickbarer Verweis, öffentlich über `public.api.bsky.app`
+> gegengeprüft. Google hat am selben Abend freigegeben, der Fall für Entwurf B ist
+> damit nie eingetreten.
+
 
 > Glasleger ist da: ein Puzzle aus Lasurglas. Jede Scheibe bringt ihre Farbe schon mit,
 > zwei übereinander mischen sie – Gelb über Blau gibt Grün. Sieben Stufen, eigene Fotos
@@ -284,7 +290,7 @@ erteilt um 17:42 Uhr. Die Werbeseite ist seit heute sichtbar (kein `noindex` meh
 
 **286 Zeichen** (gemessen, Link eingerechnet).
 
-### Entwurf B – falls Googles Prüfung länger als eine Woche dauert
+### Entwurf B – falls Googles Prüfung länger als eine Woche dauert · **nicht gebraucht**
 
 > Glasleger ist im App Store: ein Puzzle aus Lasurglas. Jede Scheibe bringt ihre Farbe
 > schon mit, zwei übereinander mischen sie – Gelb über Blau gibt Grün. Sieben Stufen,

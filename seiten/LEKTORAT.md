@@ -28,6 +28,19 @@ Prüfung dauert, was sie dauert, und ein Datum wäre ein Versprechen, das wir ni
 hell/dunkel) plus der halb bearbeitete Zustand, **0 Befunde**; live nachgesehen
 (`noindex` weg, beide Fassungen tragen die Apple-ID).
 
+**Nachtrag vom selben Abend – Google hat freigegeben.** Die Store-Seite antwortet mit 200,
+also ist der zweite Schritt sofort gefolgt: **Play-Abzeichen eingeschaltet**, Kasten
+»Android folgt« / »Android to follow« entfernt, Vorspann des Schlußabschnitts auf
+*„steht bei Google Play und im App Store"* bzw. *„is on Google Play and the App Store"*.
+Auf der **Startseite** trägt die Glasleger-Karte jetzt beide Abzeichen – die englische
+Fassung von Hand, weil `store/make_startseite_en.py` seit längerem mit »Ausgangstext
+fehlt« abbricht (fünf Regeln passen nicht mehr; eigener, älterer Befund). Erneut
+`_pruefen.py`: **0 Befunde**, und alle vier Seiten live gegengeprüft.
+
+*Zwischen den beiden Fassungen dieses Abschnitts liegen drei Stunden.* Genau dafür stand
+das Play-Abzeichen auskommentiert daneben, mit der Bedingung im Kommentar: Der Satz, der
+den Zustand nennt, und der Griff, der ihn ändert, lagen an derselben Stelle.
+
 ## Glasleger – die Seite entsteht, 08.12.2026
 
 **Anlass:** Die App steht im geschlossenen Play-Test und bei Apple in der Prüfung
