@@ -1,6 +1,7 @@
 # Wunderkammer – Post-Entwürfe (Bluesky)
 
-Stand 12.12.2026 (ersetzt die Fassung vom 10.12.). **Alle drei Entwürfe sind gepostet.**
+Stand 23.12.2026. Die drei Entwürfe vom 12.12. sind gepostet; **neu und noch nicht
+gepostet: Glasleger (Entwürfe A und B, ganz unten).**
 
 **Posten gehört seit dem 10.12.2026 mir** (`MONETARISIERUNG.md` §4.10/§11.4) – bis dahin
 stand an dieser Stelle das Gegenteil, und das war schon falsch, als es hier stand: Am
@@ -263,3 +264,42 @@ Das ist eine Änderung an elf Seiten, die live stehen, also keine, die ich neben
 mache. Der Mechanismus ist fertig und bewährt (Allowlist plus Weitergabe, 15 Zeilen
 JavaScript) und ließe sich übertragen. Sag Bescheid, dann baue ich es – sinnvollerweise
 **bevor** Entwurf A gepostet wird, sonst ist auch dieser Post nicht messbar.
+
+---
+
+## Glasleger – der Start (Anlass `glasleger-start-bluesky`)
+
+**Stand 23.12.2026:** Im App Store seit dem 10.12. (`id6840641461`), bei Google Play ist
+die Produktionsfassung 0.1.0 (2) seit heute, 20:30 Uhr, in der Prüfung – Produktionszugriff
+erteilt um 17:42 Uhr. Die Werbeseite ist seit heute sichtbar (kein `noindex` mehr).
+
+**Zwei Entwürfe, und welcher gilt, entscheidet der Laden, nicht der Kalender.**
+
+### Entwurf A – wenn die Play-Fassung live ist (der Normalfall)
+
+> Glasleger ist da: ein Puzzle aus Lasurglas. Jede Scheibe bringt ihre Farbe schon mit,
+> zwei übereinander mischen sie – Gelb über Blau gibt Grün. Sieben Stufen, eigene Fotos
+> als Glas, keine Werbung, kein Abo. Jetzt bei Google Play und im App Store.
+> https://glasleger.wunderkammer-apps.de/
+
+**286 Zeichen** (gemessen, Link eingerechnet).
+
+### Entwurf B – falls Googles Prüfung länger als eine Woche dauert
+
+> Glasleger ist im App Store: ein Puzzle aus Lasurglas. Jede Scheibe bringt ihre Farbe
+> schon mit, zwei übereinander mischen sie – Gelb über Blau gibt Grün. Sieben Stufen,
+> eigene Fotos als Glas, keine Werbung, kein Abo. Die Android-Fassung folgt.
+> https://glasleger.wunderkammer-apps.de/
+
+**283 Zeichen** (gemessen).
+
+**Warum zwei:** Ein Startpost, der beide Läden nennt, ist nur dann wahr, wenn beide
+offen sind. Apple steht seit dreizehn Tagen offen, ohne dass es irgendwo gesagt wurde –
+*und genau dieselbe Lücke hat die Werbeseite dreizehn Tage lang behauptet, es sei alles
+noch im Test.* B ist der Satz, der heute schon stimmt; A der, der in ein paar Tagen
+stimmt und mehr sagt. Vorschlag: bis zum **30.12.** auf A warten, danach B posten.
+
+**Bild:** keines. Die drei Posts vom 12.12. hatten eines; hier trägt der Link eine
+eigene Vorschaukarte (`og-de.png`, das Maßwerkfenster mit dem Satz *„Gelb über Blau
+ergibt Grün"*) – ein zweites Bild daneben wäre dasselbe Motiv doppelt.
+

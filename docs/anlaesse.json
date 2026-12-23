@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-21",
+  "stand": "2026-12-23",
   "zweck": "Anlass-Register der Marketing-Beobachtung. Grundlage ist MARKETING.md §3 (Bespielen nach echten Anlaessen, keine kuenstliche Kadenz) und MONETARISIERUNG.md §11.4. Gelesen von _tools/werbecheck.py (Teil F und --hook): offene Anlaesse erscheinen beim Sitzungsstart, bis sie erledigt oder begruendet abgewaehlt sind. Das Register ERINNERT - es postet nichts. Posten und Pinnen bleibt beim Nutzer (§4.9).",
   "hinweis": "Felder je Anlass: id (kurz, eindeutig) | app | kanal (bluesky | pinterest | beides) | art (start = App-Start/Store-Freigabe, version = neue Version mit sichtbarer Aenderung, saison = Saisonfenster mit 4-6 Wochen Vorlauf, frist = etwas verfaellt) | was (eine Zeile, was zu tun ist) | faellig (ab diesem Tag gilt der Anlass als offen, ISO) | frist (Tag, an dem es zu spaet ist, oder null) | beleg (Fundstelle - ohne Fundstelle kein Anlass, APP_REGELN/BEFUNDE) | entwurf (Datei mit dem fertigen Entwurf, oder null) | erledigt (null, oder 'JJJJ-MM-TT: was passiert ist', oder 'entfaellt: Grund'). Neue Anlaesse traegt die Sitzung ein, die das Ereignis bemerkt - ein Anlass ohne Eintrag ist ein Anlass, der vergessen wird.",
   "anlaesse": [
@@ -109,6 +109,18 @@
       "frist": null,
       "beleg": "appstore.py status: Version 1.5.2 READY_FOR_DISTRIBUTION bei Builds bis 22; 1.7.2 WAITING_FOR_REVIEW seit 21.12.2026. BinauralBeatsApp/store/appstore/de-DE/release_notes.txt",
       "entwurf": null,
+      "erledigt": null
+    },
+    {
+      "id": "glasleger-start-bluesky",
+      "app": "Glasleger",
+      "kanal": "bluesky",
+      "art": "start",
+      "was": "Startpost: Glasleger steht im App Store (seit 10.12.), die Play-Produktionsfassung ist seit 23.12. in der Pruefung. Entwurf A posten, sobald Play live ist; ab dem 30.12. ersatzweise Entwurf B (nur Apple).",
+      "faellig": "2026-12-23",
+      "frist": null,
+      "beleg": "Apple: apps.apple.com/de/app/glasleger/id6840641461, Release 2026-12-10 (iTunes-Lookup). Play: play_publish.py status -> production 2 (0.1.0), Store-Seite am 23.12. noch 404. Werbeseite seit 23.12. ohne noindex.",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
       "erledigt": null
     }
   ]

@@ -2,6 +2,32 @@
 
 Regeln: `Apps/CLAUDE.md`, Abschnitt „Endlektorat der Texte“. Je Seite ein Abschnitt, neuester oben.
 
+## Glasleger – die Seite wird sichtbar (Apple live, Play in Prüfung), 23.12.2026
+
+**Anlass:** Google hat den Produktionszugriff erteilt (23.12., 17:42 Uhr), die
+Produktionsfassung 0.1.0 (2) liegt seither in der Prüfung – und im App Store steht die
+App schon seit dem 10.12. Die Seite behauptete dagegen in beiden Sprachen, Glasleger sei
+„gerade im Test … bei Apple in der Prüfung“. *Ein Satz über einen Zustand verfällt mit
+dem Zustand, und niemand merkt es, weil der Satz selbst sich nicht ändert.*
+
+**Geändert, in beiden Sprachen:**
+- `<meta name="robots" content="noindex">` entfernt – die App ist in einem Laden zu haben.
+- Kasten »Erscheint bald« / »Coming soon« ersetzt durch das **App-Store-Abzeichen** mit der
+  echten ID (`id6840641461`) und einen kleineren Kasten »Android folgt« / »Android to follow«.
+- Schlusssatz: „erscheint bald bei Google Play und im App Store“ → „steht im App Store …
+  Die Fassung für Google Play ist in der Prüfung.“
+- `installUrl` im JSON-LD zeigt auf den App Store (vorher bewusst leer).
+- `sitemap.xml` der Hauptdomain nennt jetzt die Unterdomain und ihre englische Fassung.
+
+**Prüfpunkt 4 (inhaltlich wahr) war hier der ganze Anlass** – und er gilt weiter: Die
+Play-Abzeichen stehen auskommentiert daneben, mit der Bedingung im Kommentar
+(*„sobald die Produktionsfassung live ist“*). **Nicht** „ab morgen bei Google Play“: Die
+Prüfung dauert, was sie dauert, und ein Datum wäre ein Versprechen, das wir nicht halten.
+
+**Gegengeprüft:** `seiten/glasleger/_pruefen.py` – acht Bilder (de/en × 390/1440 ×
+hell/dunkel) plus der halb bearbeitete Zustand, **0 Befunde**; live nachgesehen
+(`noindex` weg, beide Fassungen tragen die Apple-ID).
+
 ## Glasleger – die Seite entsteht, 08.12.2026
 
 **Anlass:** Die App steht im geschlossenen Play-Test und bei Apple in der Prüfung
