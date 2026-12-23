@@ -104,11 +104,11 @@
       "app": "DeepWave",
       "kanal": "bluesky",
       "art": "version",
-      "was": "DeepWave fuer iPhone springt von 1.5.2 auf 1.7.2 - Fluesterspur, Kurse, Klangschalen und VoiceOver erreichen iOS-Nutzer zum ersten Mal. Post erst, wenn Apple freigegeben hat UND die Store-Seite die neue Fassung zeigt.",
-      "faellig": null,
+      "was": "DeepWave fuer iPhone ist von 1.5.2 auf 1.7.2 gesprungen - Fluesterspur, Kurse, Klangschalen und VoiceOver erreichen iOS-Nutzer zum ersten Mal. Entwurf liegt, Wortlaut noch nicht freigegeben.",
+      "faellig": "2026-12-22",
       "frist": null,
-      "beleg": "appstore.py status: Version 1.5.2 READY_FOR_DISTRIBUTION bei Builds bis 22; 1.7.2 WAITING_FOR_REVIEW seit 21.12.2026. BinauralBeatsApp/store/appstore/de-DE/release_notes.txt",
-      "entwurf": null,
+      "beleg": "appstore.py status 23.12.2026: Version 1.7.2 READY_FOR_DISTRIBUTION (vorher WAITING_FOR_REVIEW seit 21.12.). Oeffentliche Store-Seite (iTunes-Lookup, de): Version 1.7.2, veroeffentlicht 2026-12-22 - die Bedingung des Anlasses ist damit erfuellt. BinauralBeatsApp/store/appstore/de-DE/release_notes.txt",
+      "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
       "erledigt": null
     },
     {

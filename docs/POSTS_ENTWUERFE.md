@@ -1,7 +1,7 @@
 # Wunderkammer – Post-Entwürfe (Bluesky)
 
-Stand 23.12.2026, abends. **Alle Entwürfe dieser Mappe sind gepostet** – zuletzt
-Glasleger, Entwurf A, am Abend des 23.12.
+Stand 23.12.2026, abends. Gepostet sind die drei Entwürfe vom 12.12. und Glasleger
+(Entwurf A). **Offen und noch nicht freigegeben: DeepWave 1.7.2 für iPhone** (ganz unten).
 
 **Posten gehört seit dem 10.12.2026 mir** (`MONETARISIERUNG.md` §4.10/§11.4) – bis dahin
 stand an dieser Stelle das Gegenteil, und das war schon falsch, als es hier stand: Am
@@ -308,4 +308,40 @@ stimmt und mehr sagt. Vorschlag: bis zum **30.12.** auf A warten, danach B poste
 **Bild:** keines. Die drei Posts vom 12.12. hatten eines; hier trägt der Link eine
 eigene Vorschaukarte (`og-de.png`, das Maßwerkfenster mit dem Satz *„Gelb über Blau
 ergibt Grün"*) – ein zweites Bild daneben wäre dasselbe Motiv doppelt.
+
+---
+
+## DeepWave 1.7.2 für iPhone (Anlass `deepwave-ios-172`) · **wartet auf deine Freigabe**
+
+**Die Bedingung des Anlasses ist erfüllt** – sie lautete »posten, wenn Apple freigegeben hat
+*und* die Store-Seite die neue Fassung zeigt«. Gemessen am 23.12.2026: `appstore.py status`
+meldet 1.7.2 als `READY_FOR_DISTRIBUTION` (am 21.12. stand dort noch
+`WAITING_FOR_REVIEW`), und der öffentliche Eintrag nennt **Version 1.7.2, veröffentlicht am
+22.12.2026**. Bis heute stand im Register deshalb `faellig: null`, und der Sitzungsstart
+meldete den Eintrag seit Tagen als ungültig – *eine Bedingung, die niemand nachmißt, ist
+kein Termin, sondern ein Zettel*.
+
+Es ist der größere Sprung von beiden Läden: 1.5.2 → 1.7.2, also zwei Versionen auf einmal.
+
+### Entwurf A – was neu ist, in der Reihenfolge der Versionshinweise
+
+> DeepWave für iPhone springt von 1.5.2 auf 1.7.2: Flüsterspur (eigene Sätze leise im
+> Klang, hörbar statt unterschwellig), Kurse, Klangschalen – und VoiceOver. Vieles davon
+> erreicht iOS zum ersten Mal.
+> https://deepwave.wunderkammer-apps.de/
+
+**238 Zeichen** (gemessen, Link eingerechnet).
+
+### Entwurf B – eine Sache statt einer Liste
+
+> Neu für iPhone: DeepWave 1.7.2. Die Flüsterspur mischt deine eigenen Sätze leise in den
+> Klang – hörbar, nicht unterschwellig, gesprochen ohne Netz. Dazu Kurse, Klangschalen und
+> VoiceOver.
+> https://deepwave.wunderkammer-apps.de/
+
+**226 Zeichen** (gemessen). Empfehlung: **B** – die Flüsterspur ist das Neue, und eine
+Aufzählung von vier Dingen hat keinen Haken, an dem jemand hängenbleibt.
+
+**Keine Versionsnummer im ersten Satz von B**, weil sie niemandem etwas sagt, der die App
+nicht hat; sie steht trotzdem drin, weil sie denen etwas sagt, die sie haben.
 
