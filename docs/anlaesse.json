@@ -104,12 +104,12 @@
       "app": "DeepWave",
       "kanal": "bluesky",
       "art": "version",
-      "was": "DeepWave fuer iPhone ist von 1.5.2 auf 1.7.2 gesprungen - Fluesterspur, Kurse, Klangschalen und VoiceOver erreichen iOS-Nutzer zum ersten Mal. Entwurf liegt, Wortlaut noch nicht freigegeben.",
+      "was": "DeepWave fuer iPhone ist von 1.5.2 auf 1.7.2 gesprungen - Fluesterspur, Kurse, Klangschalen und VoiceOver erreichen iOS-Nutzer zum ersten Mal.",
       "faellig": "2026-12-22",
       "frist": null,
       "beleg": "appstore.py status 23.12.2026: Version 1.7.2 READY_FOR_DISTRIBUTION (vorher WAITING_FOR_REVIEW seit 21.12.). Oeffentliche Store-Seite (iTunes-Lookup, de): Version 1.7.2, veroeffentlicht 2026-12-22 - die Bedingung des Anlasses ist damit erfuellt. BinauralBeatsApp/store/appstore/de-DE/release_notes.txt",
       "entwurf": "wunderkammer/docs/POSTS_ENTWUERFE.md",
-      "erledigt": null
+      "erledigt": "2026-12-23: Entwurf B gepostet (226 Zeichen, Verweis-Facet gesetzt, kein Bild) - https://bsky.app/profile/wunderkammer-apps.de/post/3n5efpp6fxo2t ; oeffentlich gegengeprueft ueber public.api.bsky.app"
     },
     {
       "id": "glasleger-start-bluesky",

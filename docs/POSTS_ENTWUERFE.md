@@ -1,7 +1,7 @@
 # Wunderkammer – Post-Entwürfe (Bluesky)
 
-Stand 23.12.2026, abends. Gepostet sind die drei Entwürfe vom 12.12. und Glasleger
-(Entwurf A). **Offen und noch nicht freigegeben: DeepWave 1.7.2 für iPhone** (ganz unten).
+Stand 23.12.2026, abends. **Alle Entwürfe dieser Mappe sind gepostet** – zuletzt
+Glasleger (A) und DeepWave 1.7.2 (B) am Abend des 23.12.
 
 **Posten gehört seit dem 10.12.2026 mir** (`MONETARISIERUNG.md` §4.10/§11.4) – bis dahin
 stand an dieser Stelle das Gegenteil, und das war schon falsch, als es hier stand: Am
@@ -311,7 +311,7 @@ ergibt Grün"*) – ein zweites Bild daneben wäre dasselbe Motiv doppelt.
 
 ---
 
-## DeepWave 1.7.2 für iPhone (Anlass `deepwave-ios-172`) · **wartet auf deine Freigabe**
+## DeepWave 1.7.2 für iPhone (Anlass `deepwave-ios-172`) · **Entwurf B gepostet 23.12.2026**
 
 **Die Bedingung des Anlasses ist erfüllt** – sie lautete »posten, wenn Apple freigegeben hat
 *und* die Store-Seite die neue Fassung zeigt«. Gemessen am 23.12.2026: `appstore.py status`
@@ -339,7 +339,9 @@ Es ist der größere Sprung von beiden Läden: 1.5.2 → 1.7.2, also zwei Versio
 > VoiceOver.
 > https://deepwave.wunderkammer-apps.de/
 
-**226 Zeichen** (gemessen). Empfehlung: **B** – die Flüsterspur ist das Neue, und eine
+**226 Zeichen** (gemessen). **Gewählt und draußen:**
+<https://bsky.app/profile/wunderkammer-apps.de/post/3n5efpp6fxo2t> – öffentlich über
+`public.api.bsky.app` gegengeprüft. Empfehlung war **B** – die Flüsterspur ist das Neue, und eine
 Aufzählung von vier Dingen hat keinen Haken, an dem jemand hängenbleibt.
 
 **Keine Versionsnummer im ersten Satz von B**, weil sie niemandem etwas sagt, der die App
